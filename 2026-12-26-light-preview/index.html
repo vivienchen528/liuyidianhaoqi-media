@@ -70,7 +70,7 @@ p{font-size:16px;color:#29231E;line-height:1.9;letter-spacing:0.35px;margin-bott
         <button class="cbtn" id="b2" onclick="setR('2')">2.35:1</button>
       </div>
     </div>
-    <img id="covImg" class="cov-img" src="./images/cov_L2_1x1.jpg" alt="伦勃朗封面"/>
+    <img id="covImg" class="cov-img" src="./images/cov_L2_1x1.jpg?v=58" alt="伦勃朗封面"/>
   </div>
   <article class="art" id="artPane">
     <h1>冬天的家越亮越冷清？AI算得出光线，却算不出这13束暖光</h1>
@@ -189,7 +189,7 @@ p{font-size:16px;color:#29231E;line-height:1.9;letter-spacing:0.35px;margin-bott
 </div>
 <script>
 function setR(k){
-  document.getElementById('covImg').src = k==='1' ? './images/cov_L2_1x1.jpg' : './images/cov_L2_235x1.jpg';
+  document.getElementById('covImg').src = k==='1' ? './images/cov_L2_1x1.jpg?v=58' : './images/cov_L2_235x1.jpg';
   document.getElementById('b1').classList.toggle('on', k==='1');
   document.getElementById('b2').classList.toggle('on', k==='2');
   document.getElementById('covLbl').textContent = '封面母本 · 伦勃朗冬日窗光（' + (k==='1'?'1:1 转发方图':'2.35:1 信息流横图') + '）';
