@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"/>
-<title>周日 12/27《亚马逊抢核电》v1 预览 · 留一点好奇</title>
+<title>周日 12/27《亚马逊抢核电》v2 预览 · 留一点好奇</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
 body{background:#EAE5DC;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;color:#29231E;line-height:1.88;-webkit-font-smoothing:antialiased;padding:0 0 48px;}
@@ -48,98 +48,99 @@ p{font-size:16px;color:#29231E;line-height:1.9;letter-spacing:0.35px;margin-bott
 .foot-note{text-align:center;padding:18px 16px;font-size:12px;color:#8D7E6E;border-top:1px solid #EAE1D2;background:#F8F4EC;}
 
 .fig.plain-fig{margin:18px -10px 20px;}
+.cov-sw{flex-wrap:wrap;gap:6px}
 </style></head><body>
 <div class="shell">
   <div class="topbar">
-    <div class="t">周日 12/27《亚马逊抢核电》v1 预览</div>
+    <div class="t">周日 12/27《亚马逊抢核电》v2 预览</div>
     <div class="tabs">
       <button class="btn on" id="tabA" onclick="swTab('art')">超清正文预览</button>
       <button class="btn" id="tabO" onclick="swTab('ops')">SEO4件套与评</button>
     </div>
   </div>
   <img class="stripe-img" src="./images/00_top_stripe_nuclear_1890x18.png" alt="三色彩条"/>
-  <div class="pal-chip">
-    <span>封面取色 90/8/2：</span>
-    <span><i class="sw" style="background:#FAFBF9"></i> 纸底90%</span>
-    <span><i class="sw" style="background:#122D34"></i> <i class="sw" style="background:#C4631E"></i> 结构8%</span>
-    <span><i class="sw" style="background:#23879A"></i> 点睛2%</span>
-  </div>
   <div class="cov-panel">
     <div class="cov-ctl">
-      <span id="covLbl">封面 B · 软糖铀芯块 × AI 机房（1:1 转发方图）</span>
-      <div class="cov-sw">
-        <button class="cbtn on" id="b1" onclick="setR('1')">1:1方封</button>
+      <span id="covLbl"></span>
+      <div class="cov-sw"><button class="cbtn on" id="oA" onclick="setO('A')">A</button><button class="cbtn" id="oB" onclick="setO('B')">B</button><button class="cbtn" id="oC" onclick="setO('C')">C</button><button class="cbtn" id="oD" onclick="setO('D')">D</button>
+        <button class="cbtn on" id="b1" onclick="setR('1')">1:1</button>
         <button class="cbtn" id="b2" onclick="setR('2')">2.35:1</button>
       </div>
     </div>
-    <img id="covImg" class="cov-img" src="./images/cov_B_1x1.jpg?v=2" alt="封面"/>
+    <img id="covImg" class="cov-img" src="./images/cov2_A_1x1.jpg?v=3" alt="封面"/>
   </div>
   <article class="art" id="artPane">
-    <h1>亚马逊砸180亿美元抢核电：一颗软糖大小的铀，如何喂饱AI？</h1>
+    <h1>亚马逊砸下1300亿元抢核电：一颗软糖大的燃料，怎么喂饱AI？</h1>
     <div class="meta"><span class="l">留一点好奇</span><span class="r">周日 09:38 · 约5分钟</span></div>
-<div class="guide">✦ 周日科学探索时间。泡泡和芽芽陪你用 5 分钟，看懂一颗软糖大小的铀，凭什么让科技巨头抢着下单。</div>
-<div class="sec-h"><span class="num">01</span><h2>亚马逊为什么砸 180 亿美元买核电</h2></div>
-<p>2025 年 6 月，亚马逊和美国核电运营商塔伦能源签下一份 17 年的购电合同，总额<span class="hl-a">约 180 亿美元</span>。买的东西很简单，就是宾夕法尼亚州苏斯奎哈纳核电站 1.92 吉瓦的电，约占这座电站四分之三的出力。</p>
-<p>同一条赛道上还挤着好几家。<span class="hl-d">微软</span>签下 20 年合同，让三里岛核电站一台停运多年的机组重新发电。<span class="hl-d">谷歌</span>押注凯罗斯能源的熔盐小型堆。<span class="hl-d">Meta</span> 先包下克林顿核电站 20 年的电，今年 1 月又追加了最高 6.6 吉瓦。</p>
-<p>全世界最会写算法的几家公司，最后都跑去买了一样最老派的东西，<span class="hl-a">发电厂</span>。</p>
-<p>国际能源署今年 4 月的报告给出了原因。2025 年全球数据中心用电涨了 17%，达到 4850 亿度。到 2030 年预计逼近 <span class="hl-a">9500 亿度</span>，接近日本全国一年的用电量。</p>
-<p>芽芽读到这串数字，歪着脑袋问了泡泡一个很实在的问题。</p>
-<figure class="fig plain-fig"><img src="./images/01_comic_paoyaya_ai_power.png" alt="泡泡和芽芽漫画 AI为什么这么能吃电"/></figure>
-<p>泡泡说到了点子上。AI 数据中心一年 365 天都不能断电，太阳能要看天，风电要看风，核电站却能几乎全天候满负荷运转。美国核电机组的年均利用率常年在 <span class="hl-d">90% 以上</span>，对巨头来说，<span class="hl-a">稳定比便宜更值钱</span>。</p>
-<figure class="fig card-fig"><img src="./images/04_chart_bigtech_nuclear_ledger.png" alt="科技巨头的核电账本 数据图"/></figure>
-<div class="sec-h"><span class="num">02</span><h2>一颗软糖大小的铀，凭什么顶一吨煤</h2></div>
-<p>核电站的燃料长得一点也不起眼。二氧化铀粉末被压成一颗颗小圆柱，约 1 厘米高，和一颗小熊软糖差不多大。</p>
-<figure class="fig bleed-fig"><img src="./images/07_photo_fuel_pellet.jpg" alt="核燃料芯块实拍"/><figcaption>核燃料芯块实拍 · 约 1 厘米高 · 图源 美国能源部 公有领域</figcaption></figure>
-<p>美国核能研究所算过一笔账。一颗这样的燃料芯块释放的能量，<span class="hl-a">约等于烧掉一吨煤</span>，或者 560 多升石油。一吨煤堆起来，差不多能装满一辆小皮卡的后斗。</p>
-<p>泡泡把这颗小软糖捧给芽芽看的时候，芽芽差点没站稳。</p>
-<figure class="fig plain-fig"><img src="./images/02_comic_paoyaya_pellet_coal.png" alt="泡泡和芽芽漫画 软糖大小的燃料芯块与一吨煤"/></figure>
-<p>这么小的东西，凭什么有这么大的力气？答案要回到 <span class="hl-a">88 年前的一个雪夜</span>。</p>
-<div class="sec-h"><span class="num">03</span><h2>1938 年冬天，一次雪地散步</h2></div>
-<p>1938 年 12 月，柏林的化学家<span class="hl-d">奥托·哈恩</span>和助手施特拉斯曼做了一个连自己都困惑的实验。他们用中子轰击铀，本以为会得到比铀稍轻一点的元素，结果却测出了钡，重量只有铀的一半多。</p>
-<p>哈恩想不通，写信给远在瑞典的老搭档<span class="hl-d">莉泽·迈特纳</span>。这位犹太裔物理学家几个月前刚刚逃离纳粹德国，此前已经和哈恩合作了三十年。</p>
-<figure class="fig card-fig"><img src="./images/08_photo_hahn_meitner.jpg" alt="哈恩与迈特纳在柏林实验室"/><figcaption>约 1912 年，迈特纳与哈恩在柏林的实验室 · 公有领域</figcaption></figure>
-<p>那年 12 月末的节日假期，迈特纳在瑞典西海岸小镇孔艾尔夫，见到了同样研究物理的外甥奥托·弗里施。两人走进雪地，弗里施踩着滑雪板，迈特纳步行跟在旁边，一路争论这封信。</p>
-<p>走累了，他们坐在一截树干上，掏出纸笔算起来。迈特纳想到一个很生活化的画面，<span class="hl-a">原子核像一滴水珠</span>。铀核又大又胖，被一个中子轻轻一碰，就会像水滴一样拉长、变细，最后一分为二。</p>
-<figure class="fig plain-fig"><img src="./images/03_comic_paoyaya_snow_drop.png" alt="泡泡和芽芽漫画 原子核像一滴水珠"/></figure>
-<p>更惊人的是，裂开后的两块碎片加起来，比原来的铀核轻了一点点。少掉的那点质量，按照爱因斯坦的质能关系变成了能量。两人当场估算，一个铀核裂开放出的能量，约是一个碳原子燃烧时的<span class="hl-a">五千万倍</span>。</p>
-<p>弗里施借用了生物学里细胞分裂的说法，给这个现象起名叫<span class="hl-d">裂变</span>。1939 年 2 月，两人的论文发表在《自然》杂志上。软糖大小的芯块能顶一吨煤，秘密就在这里。</p>
+<div class="guide">✦ 周日科学探索时间。5 分钟，从一笔 1300 亿元的电费合同，聊到 88 年前的一个雪夜，再聊回你家的暖气和电费。</div>
+<p>2025 年 6 月，亚马逊签下一份 17 年的购电合同，总额<span class="hl-a">约 1300 亿元</span>。买的东西很朴素，就是美国宾夕法尼亚州一座核电站 192 万千瓦的电，差不多是这座电站四分之三的出力。</p>
+<p>再往前推 9 个月，微软和美国最大的核电运营商星座能源签约，让三里岛一台 2019 年就停掉的机组重新发电。消息公布当天，星座能源的<span class="hl-d">市值涨了两成多</span>。</p>
+<p>谷歌押注小型核反应堆，Meta 一口气包下最高 660 万千瓦。全世界最会写算法的几家公司，正<span class="hl-a">排着队给发电厂送钱</span>。</p>
+<p>一家卖云服务和网购的公司，为什么要花 1300 亿元去买电？</p>
+<figure class="fig plain-fig"><img src="./images/01_comic_paoyaya_ai_power.png?v=3" alt="插画 机房里的泡泡和芽芽"/></figure>
+<div class="sec-h"><span class="num">01</span><h2>算力的尽头，是电费单</h2></div>
+<p>先看巨头们的支出。亚马逊、微软、谷歌、Meta 四家 2025 年的资本开支加起来<span class="hl-a">接近 2.8 万亿元</span>，大头用来盖数据中心、买芯片。芯片买回来，每一块都要插上电才能干活。</p>
+<p>国际能源署的数字更直观。2025 年全球数据中心用了 4850 亿度电，约等于<span class="hl-d">四五个三峡电站</span>一年的发电量。到 2030 年预计逼近 9500 亿度，约是<span class="hl-d">中国居民一年生活用电的三分之二</span>。</p>
+<p>有钱也未必马上买得到电。在美国，新电厂排队接入电网往往要等好几年，AI 的竞争却按季度计算。直接买下一座正在运转的核电站的电，等于跳过排队，<span class="hl-a">买电其实是在买时间</span>。</p>
+<p>核电还有一个让财务总监安心的特点。机组一年到头几乎不停，美国核电站九成以上的时间都在满负荷发电。再用 17 到 20 年的长合同把价格锁住，未来十几年的电费心里就有了底。</p>
+<figure class="fig card-fig"><img src="./images/04_chart_bigtech_rmb_v2.png?v=3" alt="AI巨头的电费账本 数据图"/></figure>
+<div class="sec-h"><span class="num">02</span><h2>这笔生意的底牌，一颗软糖大小</h2></div>
+<p>巨头们抢的这份电，源头长得一点也不起眼。二氧化铀粉末被压成一颗颗小圆柱，约 1 厘米高，和一颗小熊软糖差不多大。</p>
+<figure class="fig bleed-fig"><img src="./images/07_photo_fuel_pellet.jpg?v=3" alt="核燃料芯块实拍"/><figcaption>核燃料芯块实拍 · 约 1 厘米高 · 图源 美国能源部 公有领域</figcaption></figure>
+<p>美国核能研究所算过一笔账。一颗芯块放出的能量，<span class="hl-a">约等于一吨煤</span>，或者 560 多升石油，够一辆家用车加满十来次。换成电大约两千度，<span class="hl-d">一户中国家庭能用大半年</span>。</p>
+<p>更省心的是，它放进反应堆以后，能安安静静地工作四到六年。对一刻都不能停电的机房来说，这几乎是最理想的燃料。</p>
+<figure class="fig plain-fig"><img src="./images/02_comic_paoyaya_pellet_coal.png?v=3" alt="插画 软糖大小的燃料芯块与一吨煤"/></figure>
+<p>这么小的东西，凭什么有这么大的力气？这份“底层专利”，要追到<span class="hl-a">88 年前的一个雪夜</span>。</p>
+<div class="sec-h"><span class="num">03</span><h2>底层专利，写在 1938 年的雪地里</h2></div>
+<p>1938 年 12 月，柏林的化学家<span class="hl-d">奥托·哈恩</span>和助手施特拉斯曼用中子轰击铀，本以为会得到比铀稍轻一点的元素，结果测出了钡，重量只有铀的一半多。两人都想不通。</p>
+<p>哈恩写信给远在瑞典的老搭档<span class="hl-d">莉泽·迈特纳</span>。这位犹太裔物理学家几个月前刚刚逃离纳粹德国，此前已经和哈恩合作了三十年。</p>
+<figure class="fig card-fig"><img src="./images/08_photo_hahn_meitner.jpg?v=3" alt="哈恩与迈特纳在柏林实验室"/><figcaption>约 1912 年，迈特纳与哈恩在柏林的实验室 · 公有领域</figcaption></figure>
+<p>那年年末，迈特纳在瑞典西海岸小镇孔艾尔夫，见到了同样研究物理的外甥奥托·弗里施。两人走进雪地，弗里施踩着滑雪板，迈特纳步行跟在旁边，一路讨论这封信。</p>
+<p>走累了，他们坐在一截树干上，掏出纸笔算起来。迈特纳想到一个很生活化的画面，<span class="hl-a">原子核像一滴水珠</span>。铀核又大又胖，被一个中子轻轻一碰，就会拉长、变细，最后一分为二。</p>
+<figure class="fig plain-fig"><img src="./images/03_comic_paoyaya_snow_drop_v2.png?v=3" alt="插画 雪地里的水珠一分为二"/></figure>
+<p>裂开后的两块碎片加起来，比原来的铀核轻了一点点。少掉的那点质量，按照爱因斯坦的质能关系变成了能量。两人估算，一个铀核裂开放出的能量，约是一个碳原子燃烧时的<span class="hl-a">五千万倍</span>。</p>
+<p>弗里施借用生物学里细胞分裂的说法，给它起名叫<span class="hl-d">裂变</span>。软糖大小的芯块能顶一吨煤，秘密就在这里。</p>
 <p>后来的故事有些遗憾。哈恩独得 1944 年诺贝尔化学奖，迈特纳一生被提名 48 次，始终没等到那枚奖章。1997 年，<span class="hl-d">第 109 号元素</span>以她的名字命名，叫作鿏。</p>
-<p>同一个月，意大利物理学家<span class="hl-d">费米</span>因为慢中子研究，在斯德哥尔摩领取了 1938 年诺贝尔物理学奖。领完奖他没有回国，直接带着家人去了美国。1942 年，他在芝加哥大学一座看台下面，建成了人类第一座核反应堆。</p>
-<div class="sec-h"><span class="num">04</span><h2>巨头押注的小堆，和老核电站有什么不同</h2></div>
-<p>今天的核电站，就是把这股力气小心关进笼子里。反应堆里的控制棒像一脚刹车，随时调节裂变的快慢，让能量一点点变成热水和蒸汽，再推动汽轮机发电。</p>
-<p>巨头们押注的，除了给老电站续命，还有一批新面孔，<span class="hl-a">小型模块化反应堆</span>。</p>
-<p>传统核电站像一座在现场一点点浇筑起来的大桥，动辄要建十年以上。小型堆的思路更像造飞机，在工厂里批量生产好模块，再运到现场拼装。</p>
-<p>亚马逊投资的 X-energy 用的是球床堆。燃料做成网球大小的石墨球，每个球里包着约一万八千颗<span class="hl-d">比芝麻还小的燃料颗粒</span>，每颗外面裹着好几层陶瓷外壳，能扛住 1600 摄氏度以上的高温。</p>
-<p>谷歌合作的凯罗斯能源，用熔化的氟盐带走热量，反应堆在接近常压下运行，用不着传统电站里那种高压水。两条路线都还在从图纸走向工地，首批机组大多要等到 2030 年前后。</p>
-<p>核电也有绕不开的难题。建设成本高，审批周期长，用过的燃料要妥善保管几十年甚至更久。小型堆能不能真的又快又便宜，还要等第一批机组交出成绩单。</p>
-<p>所以巨头们今天签下的合同，很多买的是<span class="hl-a">十年后的电</span>。他们押的是 AI 用电只会越来越多。</p>
-<div class="sec-h"><span class="num">05</span><h2>AI 能走多远，要看电从哪里来</h2></div>
-<p>把两段故事放在一起看，会发现一件很奇妙的事。1938 年那个雪夜，迈特纳和弗里施用纸笔推演原子核怎样裂开时，世界上还没有一台电子计算机。</p>
-<p>88 年后，全世界最聪明的算法，要靠他们当年算出来的那份能量续航。AI 跑得再快，也得先回答一个朴素的问题，<span class="hl-a">电从哪里来</span>。</p>
-<p>下次再有人聊 AI 会取代谁，你可以多补一句。真正决定 AI 能走多远的，除了芯片和算法，还有<span class="hl-d">发电厂、电网</span>，以及一颗颗比软糖还小的燃料芯块。</p>
-<p>合上手机之前，芽芽又问泡泡，那颗小软糖能烧多久？泡泡想了想说，放进反应堆以后，它能安安静静地工作四到六年。</p>
+<p>从一张草稿纸到一座反应堆，<span class="hl-a">只用了四年</span>。1942 年，物理学家费米在芝加哥大学一座看台下面，建成了人类第一座核反应堆。</p>
+<div class="sec-h"><span class="num">04</span><h2>风险投资，在押十年后的电</h2></div>
+<p>买现成核电站的电，只能解决眼前。巨头们还在往更远的地方下注，<span class="hl-a">小型模块化反应堆</span>。</p>
+<p>传统核电站像一座在现场一点点浇筑起来的大桥，动辄要建十年。小型堆的思路更像造飞机，在工厂里批量生产好模块，再运到现场拼装，目标是更快、更便宜。</p>
+<p>亚马逊投资的 X-energy，把燃料做成网球大小的石墨球，每个球里包着约一万八千颗<span class="hl-d">比芝麻还小的燃料颗粒</span>，外面裹着好几层陶瓷外壳，能扛住 1600 摄氏度以上的高温。</p>
+<p>谷歌和凯罗斯能源签下 50 万千瓦，首台机组计划在 2030 年前后投运。OpenAI 的掌门人山姆·奥特曼，也曾长期担任核能初创公司 Oklo 的董事长，2025 年 4 月才卸任。</p>
+<p>风险同样摆在桌面上。建设成本高，审批周期长，用过的燃料要妥善保管几十年甚至更久。小型堆能不能真的又快又便宜，还要等第一批机组交出成绩单。</p>
+<p>所以这些合同里，很多买的是<span class="hl-a">十年后的电</span>。巨头们押的，是 AI 用电只会越来越多。</p>
+<div class="sec-h"><span class="num">05</span><h2>这和我们有什么关系</h2></div>
+<p>电是一张共享的账单。巨头们大手笔抢电的同时，美国东部一些州的居民已经发现，自家电费在往上涨。</p>
+<p>核电也能走进日常。在山东海阳，冬天很多人家暖气片里的热量，<span class="hl-a">来自附近的核电站</span>。从 2019 年开始，“暖核一号”把核电机组的一部分蒸汽抽出来供暖，如今海阳和乳山加起来，供暖面积约 1300 万平方米。</p>
+<p>在海南昌江，全球首个陆上商用小型堆<span class="hl-d">“玲龙一号”</span>正在做投运前最后的调试。它装机 12.5 万千瓦，建成后一年约发 10 亿度电，够 52 万多户家庭用一年。中国也是全球在建核电机组最多的国家。</p>
+<p>你手机里的 AI 助手每回答一个问题，背后都有一座机房在耗电。<span class="hl-a">电价、暖气和 AI 新闻</span>，其实连在同一根电线上。</p>
+<p>1938 年那个雪夜，迈特纳和弗里施在树干上推演原子核怎样裂开时，世界上还没有一台电子计算机。88 年后，全世界最聪明的算法，要靠他们算出来的那份能量续航。</p>
 <p><span class="hl-a">宇宙里最大的力气，常常藏在最小的地方。</span>保持一点好奇，就有机会看见它。</p>
-<figure class="fig card-fig"><img src="./images/05_bookmark_three_numbers.png" alt="看懂AI抢核电的三个数字 收藏书签"/></figure>
-<figure class="fig card-fig"><img src="./images/06_official_qr_follow_card.png" alt="长按关注留一点好奇"/></figure>
+<figure class="fig card-fig"><img src="./images/05_bookmark_three_lines_v2.png?v=3" alt="看懂AI抢核电的三条线 收藏书签"/></figure>
+<figure class="fig card-fig"><img src="./images/06_official_qr_follow_card_v2.png?v=3" alt="长按关注留一点好奇"/></figure>
   </article>
   <section class="ops" id="opsPane">
-<div class="op-box"><div class="op-h">① 搜一搜主标题（30字）/ A/B 备选</div><div class="op-t">主推：亚马逊砸180亿美元抢核电：一颗软糖大小的铀，如何喂饱AI？
-备选：一颗软糖大小的铀能顶一吨煤，亚马逊微软为什么抢着买核电？</div></div>
-<div class="op-box"><div class="op-h">② 摘要（≤120字）</div><div class="op-t">亚马逊砸约 180 亿美元买下 17 年核电，微软重启三里岛，谷歌和 Meta 也在抢。一颗软糖大小的铀燃料芯块，能量约等于一吨煤。泡泡和芽芽带你回到 1938 年的雪地，看懂裂变怎样喂饱今天的 AI。</div></div>
-<div class="op-box"><div class="op-h">③ 话题标签</div><div class="op-t">#AI用电 #核电 #小型核反应堆 #诺贝尔奖 #科普</div></div>
+<div class="op-box"><div class="op-h">① 搜一搜主标题 / 备选</div><div class="op-t">主推：亚马逊砸下1300亿元抢核电：一颗软糖大的燃料，怎么喂饱AI？
+备选：AI巨头千亿元抢电：一颗软糖大小的燃料，顶一吨煤</div></div>
+<div class="op-box"><div class="op-h">② 摘要（≤120字）</div><div class="op-t">亚马逊约 1300 亿元锁定 17 年核电，微软重启三里岛。巨头抢电，其实是在抢时间。一颗软糖大的燃料芯块约顶一吨煤，秘密来自 1938 年的一个雪夜。最后聊回你家的暖气和电费。</div></div>
+<div class="op-box"><div class="op-h">③ 话题标签</div><div class="op-t">#AI用电 #核电 #小型核反应堆 #诺贝尔奖 #暖核一号</div></div>
 <div class="op-box"><div class="op-h">④ 合集与推送时刻</div><div class="op-t">合集：周日科学探索 · 泡泡和芽芽
-发送时刻：周日早 09:38（发前确认已断开美国代理）</div></div>
-<div class="op-box"><div class="op-h">⑤ 唯一置顶评</div><div class="op-t">如果一颗软糖大小的燃料能顶一吨煤，你更想把这份电留给 AI，还是留给自家的冬天暖气？</div></div>
+发送时刻：周日早 09:38（发前断开美国代理，用国内网络）</div></div>
+<div class="op-box"><div class="op-h">⑤ 唯一置顶评</div><div class="op-t">你家冬天的暖气和电费，最近有变化吗？如果暖气来自核电站，你愿意吗？</div></div>
   </section>
-  <div class="foot-note">确认定稿后，将自动升级为「10 秒一键复制发稿台」并同步配套 3:4 贴图</div>
+  <div class="foot-note">选定封面并确认定稿后，升级为 10 秒一键复制发稿台，并同步 3:4 贴图</div>
 </div>
 <script>
-function setR(k){
-  document.getElementById('covImg').src = k==='1' ? './images/cov_B_1x1.jpg?v=2' : './images/cov_B_235x1.jpg?v=2';
-  document.getElementById('b1').classList.toggle('on', k==='1');
-  document.getElementById('b2').classList.toggle('on', k==='2');
-  document.getElementById('covLbl').textContent = '封面 B · 软糖铀芯块 × AI 机房（' + (k==='1'?'1:1 转发方图':'2.35:1 信息流横图') + '）';
+var O='A', R='1', L={"A": "A · 1300亿元抢核电（雾中芯块）", "B": "B · 一颗软糖＝一吨煤", "C": "C · 1938年的雪夜", "D": "D · AI巨头千亿元抢电"};
+function upd(){
+  document.getElementById('covImg').src='./images/cov2_'+O+'_'+(R==='1'?'1x1':'235x1')+'.jpg?v=3';
+  for (var k in L) document.getElementById('o'+k).classList.toggle('on', k===O);
+  document.getElementById('b1').classList.toggle('on', R==='1');
+  document.getElementById('b2').classList.toggle('on', R==='2');
+  document.getElementById('covLbl').textContent='封面 '+L[O]+'（'+(R==='1'?'1:1 转发方图':'2.35:1 信息流横图')+'）';
 }
+function setO(k){O=k;upd();}
+function setR(k){R=k;upd();}
 function swTab(w){
   document.getElementById('artPane').classList.toggle('hide', w!=='art');
   document.getElementById('opsPane').classList.toggle('show', w==='ops');
@@ -147,4 +148,5 @@ function swTab(w){
   document.getElementById('tabO').classList.toggle('on', w==='ops');
   window.scrollTo({top:0, behavior:'smooth'});
 }
+upd();
 </script></body></html>
