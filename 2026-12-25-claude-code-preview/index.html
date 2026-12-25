@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"/>
+<title>周五 12/25 17:30《Claude Code》预览 · 留一点好奇</title>
+<style>
+body{margin:0;background:#E8E3D8;font-family:-apple-system,"PingFang SC","Noto Sans SC",sans-serif;}
+.shell{max-width:460px;margin:0 auto;background:#FCFBF7;min-height:100vh;}
+.bar{position:sticky;top:0;z-index:9;background:#26302E;color:#F4F0E6;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:700;}
+.bar button{background:#A64B2A;color:#fff;border:0;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:700;}
+.covers{padding:14px 16px;background:#F4F0E6;border-bottom:1px solid #E2DACB;font-size:12px;color:#6B6A63;}
+.covers img{width:100%;display:block;border-radius:8px;margin:6px 0 12px;box-shadow:0 4px 14px rgba(0,0,0,.12);}
+.covers .sq{width:46%;}
+.art{padding:22px 20px 40px;}
+h1{font-size:21px;line-height:1.45;color:#231B15;margin:0 0 8px;}
+.meta{font-size:12.5px;color:#8A877F;margin-bottom:22px;}
+.tip{background:#FFF7E8;border:1px solid #F0DDB8;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#6B5A3A;line-height:1.7;margin:0 16px 4px;}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#26302E;color:#fff;padding:8px 16px;border-radius:99px;font-size:13px;display:none;}
+</style></head><body><div class="shell">
+<div class="bar"><span>12/25 周五 17:30 · Claude Code</span><button onclick="copyArt()">一键复制正文</button></div>
+<div class="covers">封面 2.35:1<img src="./img/cover_235x1.png?v=1" alt="封面2.35比1"/>
+封面 1:1<br><img class="sq" src="./img/cover_1x1.png?v=1" alt="封面1比1"/></div>
+<div class="tip">配图均为排版数据图，非AI生成，无需勾选AI声明。标题复制：<b id="tt">Claude Code之父不手写代码了，盯着AI的人却更累了</b></div>
+<div class="art"><h1>Claude Code之父不手写代码了，盯着AI的人却更累了</h1><div class="meta">留一点好奇 · 科技 × 商业观察</div>
+<div id="artBody">
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">你是不是也这样：同时开着三个AI干活，像带着几个超强的员工。它们交活很快，效果常常让人眼前一亮，可一天下来，人比以前更累。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">那种累，又兴奋又被掏空。每份输出看完都要马上拍板，往下走还是推倒重来，这一步没人能替你做。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">Claude Code的创建者Boris Cherny，在12月21日的博客里说，自己已经一年多没手写过一行代码。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">按理说，他应该是最轻松的那个人。可他12月24日在X上发的长帖，讲的几乎全是另一件事：怎么带好一群AI。</p>
+<img style="width:100%;display:block;margin:20px 0 22px;border-radius:6px;" src="./img/02_likes_vs_saves.png" alt="点赞与收藏的对比"/>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">这条长帖有近千万次浏览展示，7万多次点赞，却有近15万次收藏。收藏是点赞的两倍，很多人想把它存下来，对照自己每天的工作。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">他不再守着一排终端了</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">一年前，Boris的桌面上开着许多终端窗口。一个AI做这项任务，一个AI做另一项；谁卡住了，他就切过去处理，再去看下一个。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">每个AI都在提速，唯独那个负责所有项目的人，工作被切成了许多小段。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">如果你一天里在聊天软件、邮件、几个文档和不同AI窗口之间来回切换，应该很熟悉这种感觉。回答了一整天问题，回头看，却说不清自己推进了哪几件事。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">心理学家鲁宾斯坦等人2001年做过任务切换实验。来回换任务需要额外时间，规则越复杂，切换的代价通常越大。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">同时拥有十个越来越能干的AI，也未必拥有十倍的专注力。每个AI每隔几分钟就来问同一个人要什么，瓶颈只是换了个地方。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">如今，Boris说自己95%的工作在Claude的项目空间里完成，另外5%在Slack里处理。他给项目一个较大的目标，多个AI代理自行协作，需要决定时再来找他。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">他也说，一部分同事仍然喜欢传统命令行。界面怎么选是次要的，关键在于人还需不需要亲自协调每一件小事。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">为什么带着AI干活，人反而更累</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">这种累，已经有研究给它起了名字。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">今年3月，波士顿咨询公司的研究团队在《哈佛商业评论》发文，调查了1488名美国大企业员工，把这种状态叫作AI brain fry，可以理解为用脑过载。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">他们发现，需要密集盯着AI输出的人，脑力投入多出14%，脑力疲劳多出12%，信息过载多出19%。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">出现用脑过载的人，决策疲劳比其他人多33%，自己报告的大小失误也更多。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">有意思的是，这些重度使用者报告职业倦怠的反而更少。研究者的解释是，倦怠是情绪和身体上的耗竭，用脑过载则来自注意力、工作记忆和执行控制被调用到了上限。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">翻译成日常语言：人是兴奋的，脑子是空的。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">Anthropic自己的数据也能对上。它在12月22日发布的研发报告里写道，人越来越像AI代理的管理者，常常同时指挥好几个代理。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">分析类工作有78%已经由AI主导，构建类是74%；到了需要拍板的决策类工作，这个比例只有14%。大部分AI做完的东西，最后能不能用上，仍然由人决定。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">AI可以把活干完，却不替你承担结果。交出去的活越多，留在人手里的，就越是那些最难、最耗神的判断。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">他现在干的活，越来越像在带团队</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">Boris分享了12条习惯。其中三件事，即便你从未写过代码也用得上。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">先把目标说清楚。与其给AI指定每一步怎么做，他更倾向说明想要什么结果，让它自己选路径。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">再把背景交代清楚。他会把产品原则、设计原则和安全要求写进项目，让AI明白自己在做怎样的产品。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">最后也最重要，要能核实工作是否真的做完。能跑起来、通过测试、页面符合预期，都要实实在在地验证。看见AI说完成了，并不等于完成了。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">长帖下有位产品经理留言，制定目标、明确原则、定义验收标准，这不就是管理团队吗？Boris也表示赞同。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">代码多了很多倍，账本怎么看</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">热闹的数字背后，Anthropic有两份文件更耐看。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">第一份是它提交给美国证券交易委员会的招股书。2026年第三季度，每位工程师的日均代码贡献量，超过2024年全年日均的45倍。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">可同一时期，公司员工数量反而增加了约170%。</p>
+<img style="width:100%;display:block;margin:20px 0 22px;border-radius:6px;" src="./img/03_ledger_rmb.png" alt="代码产量和企业增长"/>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">同期，过去12个月营收增长约1200%。2026年前九个月营收约合人民币2200亿元，经营亏损仍有约87亿元。写代码的边际成本在下降，算力和管理的投入远没有结束。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">第二份就是12月22日那份研发报告。今年1月到11月，研究员花在AI代理上的费用中位数涨了约100倍，按标价折算，从每天一千多元涨到十几万元。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">同一份报告估算，10月每人完成的工作量是1月的几倍。钱和代码都在成倍地涨，真正做完的事，涨得慢得多。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">这笔账提醒我们，衡量用AI的效率，不能只看生成了多少，还要看解决了什么问题、花了多少成本。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">AI说自己做完了，能信吗</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">Boris的团队自己就踩过坑。今年3月26日，Claude Code为减少恢复旧会话的开销，发布了一次优化。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">有些用户发现，隔一阵回来继续工作，Claude变得更健忘，也更容易重复。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">这个问题通过了人工审查、自动审查和多种测试，直到4月10日才修复。Anthropic在4月23日的官方复盘中披露，事后重新检查，Opus 4.7找出了问题，Opus 4.6却没有。</p>
+<img style="width:100%;display:block;margin:20px 0 22px;border-radius:6px;" src="./img/04_incident_timeline.png" alt="真实事故复盘"/>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">即使是顶尖的AI工程团队，也要在真实使用里寻找测试没覆盖到的地方。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">Anthropic在10月公开了自己的审查流程。低风险改动，自动测试和审查通过后即可上线；敏感改动需要真人审查，风险最高的需要两名真人。发起改动的人，始终要为结果负责。</p>
+<h2 style="font-size:18px;font-weight:bold;color:#26302E;margin:34px 0 16px;padding-left:10px;border-left:4px solid #A64B2A;line-height:1.5;">怎么带AI，才不被掏空</h2>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">我的判断是，接下来拉开差距的，是每天能做出多少个靠谱的判断，开了几个AI反倒其次。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">所以，与其多开一个窗口，不如先把目标一次交代完整。并行的AI少几个，返工也会少很多。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">验收标准写在开工之前。看结果时对照清单，少靠临场感觉，拍板就没那么耗神。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">集中时间验收，别让AI每隔几分钟把你叫回来。被打断的次数少了，专注力才攒得住。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">再给大脑留一点空白。连续高强度拍板之后，出门走十分钟，比再开一个对话框有用。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">AI能替我们干的活越来越多，替不了的，是那一句“就这么定了”。</p>
+<p style="font-size:16px;line-height:1.9;letter-spacing:0.5px;color:#26302E;margin:0 0 18px;text-align:justify;">你现在同时带着几个AI？最累的是哪一步？留言聊聊。</p>
+<p style="font-size:14px;font-weight:bold;color:#6B6A63;margin:30px 0 10px;">资料来源</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Boris Cherny个人博客，2026年12月21日</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Boris Cherny在X发布的长帖，2026年12月24日</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Anthropic最终招股书424B4，第143、192页</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Anthropic研发报告《How AI is changing AI research》，2026年12月22日</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Anthropic官方事故复盘，2026年4月23日；代码审查流程，2026年10月</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Bedard等，When Using AI Leads to Brain Fry，哈佛商业评论，2026年3月</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">Rubinstein等，任务切换实验，2001年</p>
+<p style="font-size:13px;line-height:1.8;color:#8A877F;margin:0 0 6px;">金额按2026年12月25日人民币汇率中间价6.70折算</p>
+</div></div></div><div id="toast">已复制，去后台粘贴</div>
+<script>
+function copyArt(){
+ const el=document.getElementById('artBody');
+ const r=document.createRange();r.selectNodeContents(el);
+ const s=window.getSelection();s.removeAllRanges();s.addRange(r);
+ let ok=false;try{ok=document.execCommand('copy');}catch(e){}
+ s.removeAllRanges();
+ const t=document.getElementById('toast');t.textContent=ok?'已复制正文，去后台粘贴':'请长按全选复制';t.style.display='block';setTimeout(()=>t.style.display='none',1800);
+}
+</script></body></html>
