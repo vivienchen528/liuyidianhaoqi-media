@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>周一12/28 10秒一键发布台 · 赔100亿也要按吨买书：850吨纸书运往美国，人类还要一页页读吗？</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F3EEE5;color:#2C221B;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;padding:20px 14px 60px}
+  .wrap{max-width:960px;margin:0 auto}
+  .hero{background:linear-gradient(135deg,#2C221B,#433327);color:#FAF7F2;border-radius:16px;padding:24px 26px;margin-bottom:18px;box-shadow:0 8px 24px rgba(44,34,27,0.18)}
+  .hero h1{margin:0 0 8px;font-size:21px;line-height:1.4}
+  .hero p{margin:0;font-size:13.5px;color:#E2D7C8;line-height:1.7}
+  .pill{display:inline-block;background:#B08346;color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+  .panel{background:#fff;border:1px solid #E3D8C8;border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:0 3px 12px rgba(44,34,27,0.05)}
+  .panel h2{margin:0 0 12px;font-size:16px;color:#2C221B}
+  .meta-row{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #F0E9DD}
+  .meta-row:last-child{border-bottom:none}
+  .meta-k{font-size:13px;font-weight:700;color:#2E4A3E}
+  .meta-v{font-size:14px;color:#2C221B;line-height:1.6}
+  .btn{border:none;border-radius:8px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer;background:#2C221B;color:#FAF7F2;transition:.15s}
+  .btn:hover{background:#3F3026}
+  .btn.gold{background:#B08346;color:#fff}
+  .btn.gold:hover{background:#966E38}
+  .btn.big{padding:13px 22px;font-size:15px;border-radius:10px}
+  .btn-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#2C221B;color:#E2BC84;padding:10px 20px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:99}
+  .toast.show{opacity:1}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .asset-card{background:#FAF7F2;border:1px solid #E3D8C8;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px}
+  .asset-title{font-size:12.5px;font-weight:700;color:#2C221B}
+  .asset-card img{width:100%;height:150px;object-fit:contain;background:#fff;border-radius:6px;border:1px solid #EAE2D5}
+  .dl-btn{text-align:center;text-decoration:none;background:#2C221B;color:#FAF7F2;font-size:12.5px;font-weight:700;padding:7px;border-radius:7px}
+  .preview-shell{max-width:430px;margin:0 auto;border:1px solid #DFD5C5;border-radius:16px;overflow:hidden;background:#FAF7F2;box-shadow:0 8px 26px rgba(44,34,27,0.08)}
+  .tip{font-size:12.5px;color:#6E6256;background:#F7EFE2;border-left:4px solid #B08346;padding:10px 12px;border-radius:6px;line-height:1.65;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="pill">✨ 周一 12/28 破万重塑版 · 伦勃朗古金褐 × 典籍墨绿专属色盘</span>
+    <h1>赔100亿也要按吨买书：850吨纸书运往美国，人类还要一页页读吗？</h1>
+    <p>10秒极速发布台：一键复制标题 / 摘要 / 置顶评论 / 朋友圈文案 / 带图富文本正文（所有图片已锁原比例防拉伸），全套公版名画与原创配图一键下载。</p>
+  </div>
+
+  <div class="panel">
+    <h2>① 10 秒复制区（标题 · 摘要 · 置顶评论 · 朋友圈）</h2>
+    <div class="meta-row">
+      <div class="meta-k">文章标题</div>
+      <div class="meta-v" id="m-title">赔100亿也要按吨买书：850吨纸书运往美国，人类还要一页页读吗？</div>
+      <button class="btn" onclick="copyText('m-title','标题已复制')">复制标题</button>
+    </div>
+    <div class="meta-row">
+      <div class="meta-k">微信摘要</div>
+      <div class="meta-v" id="m-summary">一边是约100亿元版权和解与850吨纸书跨洋运往美国，一边是AI十分钟就能讲完一本名著。拆开商业账本、古卷原件与人类理解的边界。</div>
+      <button class="btn" onclick="copyText('m-summary','摘要已复制')">复制摘要</button>
+    </div>
+    <div class="meta-row">
+      <div class="meta-k">置顶评论</div>
+      <div class="meta-v" id="m-comment">你有没有哪本书，年轻时怎么也读不懂，后来再翻开却突然读懂了？或者你平时怎么搭配用AI和纸质书？评论区聊聊！</div>
+      <button class="btn" onclick="copyText('m-comment','置顶评论已复制')">复制评论</button>
+    </div>
+    <div class="meta-row">
+      <div class="meta-k">朋友圈文案</div>
+      <div class="meta-v" id="m-moments">赔100亿也要按吨买书：850吨纸书运往美国，AI巨头抢着扫纸质书，我们还需要自己一页页读吗？从版权账本、公元270年《道德经》残卷到三步慢读法，周一早茶5分钟。</div>
+      <button class="btn" onclick="copyText('m-moments','朋友圈文案已复制')">复制文案</button>
+    </div>
+    <div class="tip">
+      <b>发稿合规提示：</b>本文仅含 1 张 AI 辅助生成原创概念插画（图4《桌上的一页》），其余均为大都会/普林斯顿公版馆藏与数据原创制图；发稿时请勾选<b>「原创声明」</b>并按平台规则勾选<b>「AI 辅助创作声明」</b>。
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>② 一键复制富文本正文（直接粘贴到微信公众号编辑器）</h2>
+    <div class="btn-bar">
+      <button class="btn gold big" onclick="copyRich('primary')">✨ 一键复制完整正文（主线路 · 推荐）</button>
+      <button class="btn" onclick="copyRich('backup')">备用线路复制（GitHub Raw）</button>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>③ 全套高清封面与配图（点击下载原图）</h2>
+    <div class="grid"><div class="asset-card">
+      <div class="asset-title">封面大图（2.35:1 · 伦勃朗1653名画）</div>
+      <img src="img/cover_235x1.png?v=1" alt="封面大图（2.35:1 · 伦勃朗1653名画）"/>
+      <a class="dl-btn" href="img/cover_235x1.png?v=1" download="cover_235x1.png">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">朋友圈方图（1:1 · 伦勃朗1653名画）</div>
+      <img src="img/cover_1x1.png?v=1" alt="朋友圈方图（1:1 · 伦勃朗1653名画）"/>
+      <a class="dl-btn" href="img/cover_1x1.png?v=1" download="cover_1x1.png">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">图1 · 原创分析图《一本书的两条价值路径》</div>
+      <img src="img/02_chart_book_two_paths.png?v=1" alt="图1 · 原创分析图《一本书的两条价值路径》"/>
+      <a class="dl-btn" href="img/02_chart_book_two_paths.png?v=1" download="02_chart_book_two_paths.png">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">图2 · 公元270年索紞《道德经》残卷（普林斯顿公版）</div>
+      <img src="img/03_princeton_daodejing_270ad.jpg?v=1" alt="图2 · 公元270年索紞《道德经》残卷（普林斯顿公版）"/>
+      <a class="dl-btn" href="img/03_princeton_daodejing_270ad.jpg?v=1" download="03_princeton_daodejing_270ad.jpg">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">图3 · 伦勃朗《亚里士多德凝视荷马半身像》（大都会公版）</div>
+      <img src="img/01_rembrandt_aristotle_1653.jpg?v=1" alt="图3 · 伦勃朗《亚里士多德凝视荷马半身像》（大都会公版）"/>
+      <a class="dl-btn" href="img/01_rembrandt_aristotle_1653.jpg?v=1" download="01_rembrandt_aristotle_1653.jpg">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">图4 · 原创极简概念插画《桌上的一页》（design by Vivi）</div>
+      <img src="img/04_sketch_desk_two_pages.png?v=1" alt="图4 · 原创极简概念插画《桌上的一页》（design by Vivi）"/>
+      <a class="dl-btn" href="img/04_sketch_desk_two_pages.png?v=1" download="04_sketch_desk_two_pages.png">↓ 下载高清原图</a>
+    </div>
+<div class="asset-card">
+      <div class="asset-title">图5 · 周一认知卡片《理解一本书的过程》</div>
+      <img src="img/05_card_cognition.png?v=1" alt="图5 · 周一认知卡片《理解一本书的过程》"/>
+      <a class="dl-btn" href="img/05_card_cognition.png?v=1" download="05_card_cognition.png">↓ 下载高清原图</a>
+    </div></div>
+  </div>
+
+  <div class="panel">
+    <h2>④ 微信手机端 1:1 实时排版预览</h2>
+    <div class="preview-shell" id="preview-box"><p style="margin:0;padding:0;line-height:0;font-size:0;"><br/></p>
+<section data-role="outer" style="background-color:#FAF7F2;padding:0 0 28px;color:#2A231E;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans SC',sans-serif;">
+<section style="height:5px;background:linear-gradient(90deg,#2C221B 0%,#2C221B 48%,#B08346 48%,#B08346 78%,#2E4A3E 78%,#2E4A3E 100%);"></section>
+<p style="margin:0 18px 18px;padding:16px 0 12px;border-bottom:1px solid #E3D8C8;font-size:12.5px;line-height:1.75;color:#786B5E;"><strong style="color:#2C221B;letter-spacing:1.6px;">● 周一科技与商业观察 · 留一点好奇</strong><br/>周一早茶 4 分钟 · 版权账本 × 千年古卷 × 阅读心理 · 含原创路径图与「三步慢读法」</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果AI用十分钟就能给你讲完《红楼梦》，你还会翻开那本厚厚的纸质书吗？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">魔幻的是，一边是越来越多人习惯让AI提炼长文、几秒钟看懂一本书，另一边，全球最顶级的AI巨头却在反着来，花重金按吨扫货纸质书。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">2026年12月，媒体把美国法院公开文件与海运记录放在一起，拼出了一组让出版圈和科技圈同时震动的数字。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">Claude母公司Anthropic的采购合作伙伴，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">先后分31批从东亚向美国运去约850吨纸质书</strong>。如果按每本平均400克算，大约是两百多万册。当然，这是运输重量估算，不能证明每一本都已被扫描或销毁，更不代表它们全是绝版古书。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">更耐人寻味的是时间线。就在今年7月，美国法院才最终批准Anthropic高达15亿美元的图书版权和解方案，按当下汇率<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">折合人民币约100亿元</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">几乎同一时间，Meta诉讼解封文件也披露，截至2025年10月其内部项目<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">已购或订购239万册纸书、扫描约123万册</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">一边是天价版权账单，一边是跨洋按吨买书。在这个信息过剩的时代，科技巨头为什么非要抢人类印在纸上的书？而一本书，又只是一份等待被压缩的文本吗？</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">一、一本书的价格，早就不只是封底那个数字</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">要看懂这轮扫书潮，得先翻开AI公司的语料账本。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">大模型需要海量训练材料，但不是所有文字都值同一个价。一本结构严密的科学著作、一部人物幽微的文学经典，和一万条重复的互联网短评，给模型带来的信息密度天差地别。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">尤其是网上充斥着越来越多AI生成内容之后，来自真实人类、有清晰出处、包含罕见视角与复杂论证的文本，正变成稀缺资产。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">2024年《自然》杂志的一篇论文揭示过一个现象，如果多代模型反复吃前一代自己生成的数据，长尾里那些罕见而微妙的细节会逐渐消失，就像拿一张已经模糊的复印件不断再复印。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">当然，也有后续实证指出，只要持续混入真实人类数据、科学管理合成数据，模型退化并非注定发生。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">所以，这并非全盘否定合成数据，而是说明<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">高质量人类原著的含金量正在被资本重新定价。</span></p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">一册二手书在书店里只卖十几美元，可当它的知识结构通过训练与授权，进入按月收费的AI商业服务时，它就有了远超纸张与油墨的价格。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">商业变现已经落地。美国学术出版商Wiley在截至2026年4月的财年里，录得<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">约4900万美元AI相关收入，同比增长23%</strong>。韩国受访的121家出版社里，28家近三年接到陌生大宗订单，当地正筹建AI图书授权平台。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">知识正在长出一门全新的B端生意。只是在这场百亿级博弈里，写书的人该如何拿到合理回报，仍是悬而未决的账。</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">二、同一本书，正在走上两条完全不同的路</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">翻看美国联邦法院的裁定书，里面藏着一个颇具冲击力的操作细节。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">Anthropic合法买下纸质书后，由供应商拆掉装订、逐页扫描成数字文件，再把买来的纸质副本丢弃。在该案具体条件下，法官认定合法购书后的内部格式转换与训练属于合理使用，却明确驳回了盗版建库的合理使用抗辩。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">今年7月那笔约100亿元人民币的巨额和解，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">针对的正是盗版副本争议，而不是拆书罚款</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">把这件事简化成“硅谷AI焚书”并不准确，可拿到一张法律许可，也远远不等于解决了文化与记忆的全部问题。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">把镜头移向大西洋彼岸，你会看到另一条完全不同的路径。牛津大学博德利图书馆与OpenAI展开合作试点，尝试把原本难以获取的公版历史学位论文数字化，让全球研究者能够公开检索。商业采购扫描与馆藏开放保护，出发点与终点截然不同。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/02_chart_book_two_paths.png?v=1" alt="留一点好奇原创分析图：一本书的两条价值路径" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">原创概念分析图：同一本书在商业资本逻辑与文化记忆逻辑中的不同流转</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">两条路径都让文字获得了新形态，却逼出了一个躲不开的问题，一本书除了文字，到底还保存了什么？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">看看现藏于普林斯顿大学艺术博物馆的《道德经》手卷。公元270年，书家索紞一笔一画写下第51至81章，穿越一千七百多年留存至今。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/03_princeton_daodejing_270ad.jpg?v=1" alt="公元270年索紞手写《道德经》残卷，普林斯顿大学艺术博物馆藏" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">西晋索紞《道德经》残卷局部（公元270年，普林斯顿大学艺术博物馆公版馆藏），墨迹、纸纹与历代印章共同构成实体原件记忆</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果只把这几千个汉字敲进电脑，我们还能看见宣纸的纹理、隶书转楷的笔意，以及后世收藏者在卷尾盖下的一方方印章吗？<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">文字可以零成本复制，具体的历史原件却一旦消失便不可再造。</span></p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">三、为什么同一本书，我们会读一遍、又读一遍？</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">这几年，我一直在尝试把古典著作和艺术放进同一个学习空间里。从《道德经》里的取舍与留白、希腊神话里的冒险与诱惑，到《红楼梦》里的器物、家族与兴衰，这些看似遥远的文本，总能和当下生活发生奇妙的共振。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">做这些作品时，最打动人的从不是把古书压成三条干货，而是<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">同一个故事，在不同年龄、不同心境的人手里，会生长出完全不同的问题。</span></p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">《奥德赛》里，主人公为了听见塞壬的歌声又不迷失方向，提前让人把自己绑在桅杆上。今天面对算法源源不断的信息推送，我们读到这一段，依然会停下来问自己，什么是真正想看的，什么只是在收割注意力？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">《红楼梦》如果让AI压缩成一句话，大概就是“一个大家族由盛转衰”。可人物的体面、委屈、犹疑与彼此错过，只有在慢慢翻页的时间里，才会真正沉到心里。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">心理学研究也印证了这一点。2024年一项汇总70项实验的元分析发现，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">阅读小说与共情、理解他人心理存在温和而显著的正向关联</strong>。它不说明读书人更聪明，却提醒我们，故事提供了一次走进别人生命的排练。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">麻省理工学院团队对人类集体记忆的研究同样耐人寻味。口耳相传的关注往往衰减得极快，真正帮文化跨越几百年的，恰恰是文本、器物与图像这些物质载体。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/01_rembrandt_aristotle_1653.jpg?v=1" alt="伦勃朗1653年油画《亚里士多德凝视荷马半身像》，大都会艺术博物馆藏" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">伦勃朗《亚里士多德凝视荷马半身像》（1653年，美国大都会艺术博物馆公版馆藏）</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">就像大都会艺术博物馆收藏的那幅名画。1653年，伦勃朗画下古希腊哲学家亚里士多德，把手轻轻搭在更古老的诗人荷马雕像上，神情沉静。三百七十多年过去，隔着屏幕看见这双手，我们依然能听见两代人类跨越千年的低声对话。</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">四、在AI时代，留给自己的三步慢读法</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">其实，AI与纸质书从来不是你死我活的对手。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果想快速摸清一本陌生专著的脉络，完全可以让AI先搭框架、查背景、对比不同学派的观点。这是技术送给现代人最慷慨的效率礼物。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">但到了真正触动你的那一页，不妨把阅读权交还给自己的眼睛。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/04_sketch_desk_two_pages.png?v=1" alt="留一点好奇原创插画：桌上的一页" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">纸页与屏幕并置，效率交给工具，理解留给自己（原创插画 design by Vivi）</p>
+<section style="margin:24px 18px;height:1px;background:linear-gradient(90deg,rgba(176,131,70,0.12) 0%,rgba(176,131,70,0.65) 50%,rgba(176,131,70,0.12) 100%);"></section>
+<section style="margin:18px 18px 20px;padding:16px 16px 15px;background-color:#F3EEE5;border:1px solid #DFD5C5;border-radius:8px;">
+<p style="margin:0 0 11px;"><span style="display:inline-block;background-color:#2C221B;color:#E2BC84;font-size:12.5px;font-weight:700;letter-spacing:1.2px;padding:3px 11px;border-radius:4px;">✦ 留给你的三步慢读法</span></p>
+<p style="margin:0 0 11px;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">下次翻开一本你喜欢的书，可以试试一个特别轻的小办法：<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">先自己安静读两页，随手写下一个冒出来的疑问；再请AI给出不同角度的解释，并让它标出可查证的原文或艺术出处；最后合上屏幕，重新读一遍那两页纸。</span></p>
+<p style="margin:0 0 11px;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">你可能会赞同AI的拆解，也可能会突然发现，当年读过的同一句话，今天竟然照见了自己此刻的处境。</p>
+<p style="margin:0;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">不需要为读不完所有书而焦虑，也没必要把阅读变成一场拼速度的比赛。<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">一本书有它作为商品的价格，有它作为语料的数据价，还有它在你生命里慢慢发生的事。</span>最后一种价值，AI算不出来，也没必要催着它立刻兑现。</p>
+</section>
+<p style="margin:18px 18px 20px;padding:0;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/05_card_cognition.png?v=1" alt="留一点好奇周一认知卡片：理解一本书的过程" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<section style="margin:18px 18px 16px;padding:14px 16px;background-color:#EEF3F0;border:1px solid #D0DDD6;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;line-height:1.85;color:#2E4A3E;font-weight:600;">今晚睡前，不妨翻开手边的一本书，哪怕只停在某一页、读上十分钟。你有没有哪本书，年轻时怎么也读不懂，后来再翻开却突然读懂了？评论区聊聊你的那本书，也可以顺手转给爱看书的朋友。</p>
+</section>
+<section style="margin:24px 18px;height:1px;background:linear-gradient(90deg,rgba(176,131,70,0.12) 0%,rgba(176,131,70,0.65) 50%,rgba(176,131,70,0.12) 100%);"></section>
+<p style="margin:0 18px 8px;font-size:12px;font-weight:700;letter-spacing:1.5px;color:#2E4A3E;">参考资料与影像来源</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">美国联邦加州北区法院 Bartz v. Anthropic 裁定（3:24-cv-05417，2025年6月23日）及美国作家协会关于15亿美元和解最终批准公告（2026年7月20日）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">韩国《中央日报》东亚购书海运记录调查、财联社（2026年12月24日）与澎湃新闻（2026年12月25日）相关报道；404 Media 与 Politico、Guardian 关于 Meta Project Vellum 诉讼披露文件报道（2026年12月）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">John Wiley &amp; Sons FY2026 SEC 官方披露文件（AI收入约4900万美元，同比+23%）；路透社关于韩国出版业AI授权平台报道（2026年12月10日）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">Shumailov et al., &quot;AI models collapse when trained on recursively generated data&quot;, Nature (2024)；Gerstgrasser et al., &quot;Is Model Collapse Inevitable?&quot; (2024)；Wimmer et al., 阅读小说与社会认知预注册元分析（2024）；Candia et al., 集体记忆衰减研究，Nature Human Behaviour (2018)</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">牛津大学博德利图书馆（Bodleian Libraries）与 OpenAI 数字化合作公告（2025年）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">影像来源：美国大都会艺术博物馆（The Met）公有领域馆藏（437394）、普林斯顿大学艺术博物馆公有领域馆藏（1998-116）；概念分析图、认知卡片与原创概念插画（AI辅助生成）：留一点好奇 / design by Vivi</p>
+<section style="margin:26px 18px 4px;padding:22px 18px 18px;background-color:#FFFFFF;border:1px solid #E3D8C8;border-radius:10px;text-align:center;"><p style="margin:0 0 8px;font-size:12px;letter-spacing:2.4px;color:#B08346;font-weight:700;">留 一 点 好 奇</p><p style="margin:0 0 14px;font-size:13.5px;line-height:1.75;color:#524840;">每天留一点好奇，陪你看清科技、商业与人文世界</p><p style="margin:0 auto 10px;width:136px;line-height:0;"><img src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-28-ai-old-books/img/99_qr.png?v=1" alt="留一点好奇二维码" style="width:136px;height:auto !important;max-width:136px;display:block;margin:0 auto;border-radius:6px;"/></p><p style="margin:0;font-size:12px;color:#8D8276;">长按识别二维码 · 关注「留一点好奇」</p></section>
+</section>
+<p style="margin:0;padding:0;line-height:0;font-size:0;"><br/></p></div>
+  </div>
+</div>
+
+<div id="hidden-backup" style="position:fixed;left:-99999px;top:0;"><p style="margin:0;padding:0;line-height:0;font-size:0;"><br/></p>
+<section data-role="outer" style="background-color:#FAF7F2;padding:0 0 28px;color:#2A231E;box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Noto Sans SC',sans-serif;">
+<section style="height:5px;background:linear-gradient(90deg,#2C221B 0%,#2C221B 48%,#B08346 48%,#B08346 78%,#2E4A3E 78%,#2E4A3E 100%);"></section>
+<p style="margin:0 18px 18px;padding:16px 0 12px;border-bottom:1px solid #E3D8C8;font-size:12.5px;line-height:1.75;color:#786B5E;"><strong style="color:#2C221B;letter-spacing:1.6px;">● 周一科技与商业观察 · 留一点好奇</strong><br/>周一早茶 4 分钟 · 版权账本 × 千年古卷 × 阅读心理 · 含原创路径图与「三步慢读法」</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果AI用十分钟就能给你讲完《红楼梦》，你还会翻开那本厚厚的纸质书吗？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">魔幻的是，一边是越来越多人习惯让AI提炼长文、几秒钟看懂一本书，另一边，全球最顶级的AI巨头却在反着来，花重金按吨扫货纸质书。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">2026年12月，媒体把美国法院公开文件与海运记录放在一起，拼出了一组让出版圈和科技圈同时震动的数字。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">Claude母公司Anthropic的采购合作伙伴，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">先后分31批从东亚向美国运去约850吨纸质书</strong>。如果按每本平均400克算，大约是两百多万册。当然，这是运输重量估算，不能证明每一本都已被扫描或销毁，更不代表它们全是绝版古书。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">更耐人寻味的是时间线。就在今年7月，美国法院才最终批准Anthropic高达15亿美元的图书版权和解方案，按当下汇率<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">折合人民币约100亿元</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">几乎同一时间，Meta诉讼解封文件也披露，截至2025年10月其内部项目<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">已购或订购239万册纸书、扫描约123万册</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">一边是天价版权账单，一边是跨洋按吨买书。在这个信息过剩的时代，科技巨头为什么非要抢人类印在纸上的书？而一本书，又只是一份等待被压缩的文本吗？</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">一、一本书的价格，早就不只是封底那个数字</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">要看懂这轮扫书潮，得先翻开AI公司的语料账本。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">大模型需要海量训练材料，但不是所有文字都值同一个价。一本结构严密的科学著作、一部人物幽微的文学经典，和一万条重复的互联网短评，给模型带来的信息密度天差地别。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">尤其是网上充斥着越来越多AI生成内容之后，来自真实人类、有清晰出处、包含罕见视角与复杂论证的文本，正变成稀缺资产。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">2024年《自然》杂志的一篇论文揭示过一个现象，如果多代模型反复吃前一代自己生成的数据，长尾里那些罕见而微妙的细节会逐渐消失，就像拿一张已经模糊的复印件不断再复印。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">当然，也有后续实证指出，只要持续混入真实人类数据、科学管理合成数据，模型退化并非注定发生。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">所以，这并非全盘否定合成数据，而是说明<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">高质量人类原著的含金量正在被资本重新定价。</span></p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">一册二手书在书店里只卖十几美元，可当它的知识结构通过训练与授权，进入按月收费的AI商业服务时，它就有了远超纸张与油墨的价格。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">商业变现已经落地。美国学术出版商Wiley在截至2026年4月的财年里，录得<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">约4900万美元AI相关收入，同比增长23%</strong>。韩国受访的121家出版社里，28家近三年接到陌生大宗订单，当地正筹建AI图书授权平台。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">知识正在长出一门全新的B端生意。只是在这场百亿级博弈里，写书的人该如何拿到合理回报，仍是悬而未决的账。</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">二、同一本书，正在走上两条完全不同的路</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">翻看美国联邦法院的裁定书，里面藏着一个颇具冲击力的操作细节。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">Anthropic合法买下纸质书后，由供应商拆掉装订、逐页扫描成数字文件，再把买来的纸质副本丢弃。在该案具体条件下，法官认定合法购书后的内部格式转换与训练属于合理使用，却明确驳回了盗版建库的合理使用抗辩。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">今年7月那笔约100亿元人民币的巨额和解，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">针对的正是盗版副本争议，而不是拆书罚款</strong>。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">把这件事简化成“硅谷AI焚书”并不准确，可拿到一张法律许可，也远远不等于解决了文化与记忆的全部问题。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">把镜头移向大西洋彼岸，你会看到另一条完全不同的路径。牛津大学博德利图书馆与OpenAI展开合作试点，尝试把原本难以获取的公版历史学位论文数字化，让全球研究者能够公开检索。商业采购扫描与馆藏开放保护，出发点与终点截然不同。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/02_chart_book_two_paths.png?v=1" alt="留一点好奇原创分析图：一本书的两条价值路径" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">原创概念分析图：同一本书在商业资本逻辑与文化记忆逻辑中的不同流转</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">两条路径都让文字获得了新形态，却逼出了一个躲不开的问题，一本书除了文字，到底还保存了什么？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">看看现藏于普林斯顿大学艺术博物馆的《道德经》手卷。公元270年，书家索紞一笔一画写下第51至81章，穿越一千七百多年留存至今。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/03_princeton_daodejing_270ad.jpg?v=1" alt="公元270年索紞手写《道德经》残卷，普林斯顿大学艺术博物馆藏" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">西晋索紞《道德经》残卷局部（公元270年，普林斯顿大学艺术博物馆公版馆藏），墨迹、纸纹与历代印章共同构成实体原件记忆</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果只把这几千个汉字敲进电脑，我们还能看见宣纸的纹理、隶书转楷的笔意，以及后世收藏者在卷尾盖下的一方方印章吗？<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">文字可以零成本复制，具体的历史原件却一旦消失便不可再造。</span></p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">三、为什么同一本书，我们会读一遍、又读一遍？</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">这几年，我一直在尝试把古典著作和艺术放进同一个学习空间里。从《道德经》里的取舍与留白、希腊神话里的冒险与诱惑，到《红楼梦》里的器物、家族与兴衰，这些看似遥远的文本，总能和当下生活发生奇妙的共振。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">做这些作品时，最打动人的从不是把古书压成三条干货，而是<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">同一个故事，在不同年龄、不同心境的人手里，会生长出完全不同的问题。</span></p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">《奥德赛》里，主人公为了听见塞壬的歌声又不迷失方向，提前让人把自己绑在桅杆上。今天面对算法源源不断的信息推送，我们读到这一段，依然会停下来问自己，什么是真正想看的，什么只是在收割注意力？</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">《红楼梦》如果让AI压缩成一句话，大概就是“一个大家族由盛转衰”。可人物的体面、委屈、犹疑与彼此错过，只有在慢慢翻页的时间里，才会真正沉到心里。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">心理学研究也印证了这一点。2024年一项汇总70项实验的元分析发现，<strong style="color:#2C221B;border-bottom:1.5px solid #B08346;padding-bottom:1px;">阅读小说与共情、理解他人心理存在温和而显著的正向关联</strong>。它不说明读书人更聪明，却提醒我们，故事提供了一次走进别人生命的排练。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">麻省理工学院团队对人类集体记忆的研究同样耐人寻味。口耳相传的关注往往衰减得极快，真正帮文化跨越几百年的，恰恰是文本、器物与图像这些物质载体。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/01_rembrandt_aristotle_1653.jpg?v=1" alt="伦勃朗1653年油画《亚里士多德凝视荷马半身像》，大都会艺术博物馆藏" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">伦勃朗《亚里士多德凝视荷马半身像》（1653年，美国大都会艺术博物馆公版馆藏）</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">就像大都会艺术博物馆收藏的那幅名画。1653年，伦勃朗画下古希腊哲学家亚里士多德，把手轻轻搭在更古老的诗人荷马雕像上，神情沉静。三百七十多年过去，隔着屏幕看见这双手，我们依然能听见两代人类跨越千年的低声对话。</p>
+<h2 style="margin:30px 18px 16px;padding:4px 0 8px 12px;border-left:4px solid #2C221B;border-bottom:1px solid #E3D8C8;font-size:17.5px;font-weight:700;line-height:1.48;color:#2C221B;letter-spacing:0.3px;">四、在AI时代，留给自己的三步慢读法</h2>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">其实，AI与纸质书从来不是你死我活的对手。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">如果想快速摸清一本陌生专著的脉络，完全可以让AI先搭框架、查背景、对比不同学派的观点。这是技术送给现代人最慷慨的效率礼物。</p>
+<p style="margin:0 18px 16px;font-size:15.5px;line-height:1.92;color:#2A231E;text-align:justify;letter-spacing:0.35px;">但到了真正触动你的那一页，不妨把阅读权交还给自己的眼睛。</p>
+<p style="margin:18px 18px 6px;padding:0;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/04_sketch_desk_two_pages.png?v=1" alt="留一点好奇原创插画：桌上的一页" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<p style="margin:0 18px 20px;font-size:12.5px;line-height:1.65;color:#786B5E;text-align:center;">纸页与屏幕并置，效率交给工具，理解留给自己（原创插画 design by Vivi）</p>
+<section style="margin:24px 18px;height:1px;background:linear-gradient(90deg,rgba(176,131,70,0.12) 0%,rgba(176,131,70,0.65) 50%,rgba(176,131,70,0.12) 100%);"></section>
+<section style="margin:18px 18px 20px;padding:16px 16px 15px;background-color:#F3EEE5;border:1px solid #DFD5C5;border-radius:8px;">
+<p style="margin:0 0 11px;"><span style="display:inline-block;background-color:#2C221B;color:#E2BC84;font-size:12.5px;font-weight:700;letter-spacing:1.2px;padding:3px 11px;border-radius:4px;">✦ 留给你的三步慢读法</span></p>
+<p style="margin:0 0 11px;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">下次翻开一本你喜欢的书，可以试试一个特别轻的小办法：<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">先自己安静读两页，随手写下一个冒出来的疑问；再请AI给出不同角度的解释，并让它标出可查证的原文或艺术出处；最后合上屏幕，重新读一遍那两页纸。</span></p>
+<p style="margin:0 0 11px;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">你可能会赞同AI的拆解，也可能会突然发现，当年读过的同一句话，今天竟然照见了自己此刻的处境。</p>
+<p style="margin:0;font-size:15px;line-height:1.88;color:#2A231E;text-align:justify;letter-spacing:0.35px;">不需要为读不完所有书而焦虑，也没必要把阅读变成一场拼速度的比赛。<span style="color:#2C221B;font-weight:700;background-color:#F3EAD9;padding:1px 4px;border-bottom:2px solid #B08346;">一本书有它作为商品的价格，有它作为语料的数据价，还有它在你生命里慢慢发生的事。</span>最后一种价值，AI算不出来，也没必要催着它立刻兑现。</p>
+</section>
+<p style="margin:18px 18px 20px;padding:0;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/05_card_cognition.png?v=1" alt="留一点好奇周一认知卡片：理解一本书的过程" style="width:100%;height:auto !important;max-width:100%;display:block;border-radius:6px;border:0;"/></p>
+<section style="margin:18px 18px 16px;padding:14px 16px;background-color:#EEF3F0;border:1px solid #D0DDD6;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;line-height:1.85;color:#2E4A3E;font-weight:600;">今晚睡前，不妨翻开手边的一本书，哪怕只停在某一页、读上十分钟。你有没有哪本书，年轻时怎么也读不懂，后来再翻开却突然读懂了？评论区聊聊你的那本书，也可以顺手转给爱看书的朋友。</p>
+</section>
+<section style="margin:24px 18px;height:1px;background:linear-gradient(90deg,rgba(176,131,70,0.12) 0%,rgba(176,131,70,0.65) 50%,rgba(176,131,70,0.12) 100%);"></section>
+<p style="margin:0 18px 8px;font-size:12px;font-weight:700;letter-spacing:1.5px;color:#2E4A3E;">参考资料与影像来源</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">美国联邦加州北区法院 Bartz v. Anthropic 裁定（3:24-cv-05417，2025年6月23日）及美国作家协会关于15亿美元和解最终批准公告（2026年7月20日）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">韩国《中央日报》东亚购书海运记录调查、财联社（2026年12月24日）与澎湃新闻（2026年12月25日）相关报道；404 Media 与 Politico、Guardian 关于 Meta Project Vellum 诉讼披露文件报道（2026年12月）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">John Wiley &amp; Sons FY2026 SEC 官方披露文件（AI收入约4900万美元，同比+23%）；路透社关于韩国出版业AI授权平台报道（2026年12月10日）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">Shumailov et al., &quot;AI models collapse when trained on recursively generated data&quot;, Nature (2024)；Gerstgrasser et al., &quot;Is Model Collapse Inevitable?&quot; (2024)；Wimmer et al., 阅读小说与社会认知预注册元分析（2024）；Candia et al., 集体记忆衰减研究，Nature Human Behaviour (2018)</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">牛津大学博德利图书馆（Bodleian Libraries）与 OpenAI 数字化合作公告（2025年）</p>
+<p style="margin:0 18px 6px;font-size:12.5px;line-height:1.75;color:#786B5E;">影像来源：美国大都会艺术博物馆（The Met）公有领域馆藏（437394）、普林斯顿大学艺术博物馆公有领域馆藏（1998-116）；概念分析图、认知卡片与原创概念插画（AI辅助生成）：留一点好奇 / design by Vivi</p>
+<section style="margin:26px 18px 4px;padding:22px 18px 18px;background-color:#FFFFFF;border:1px solid #E3D8C8;border-radius:10px;text-align:center;"><p style="margin:0 0 8px;font-size:12px;letter-spacing:2.4px;color:#B08346;font-weight:700;">留 一 点 好 奇</p><p style="margin:0 0 14px;font-size:13.5px;line-height:1.75;color:#524840;">每天留一点好奇，陪你看清科技、商业与人文世界</p><p style="margin:0 auto 10px;width:136px;line-height:0;"><img src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-28-ai-old-books/img/99_qr.png?v=1" alt="留一点好奇二维码" style="width:136px;height:auto !important;max-width:136px;display:block;margin:0 auto;border-radius:6px;"/></p><p style="margin:0;font-size:12px;color:#8D8276;">长按识别二维码 · 关注「留一点好奇」</p></section>
+</section>
+<p style="margin:0;padding:0;line-height:0;font-size:0;"><br/></p></div>
+<div class="toast" id="toast">已复制</div>
+
+<script>
+const META_DATA = {"title": "赔100亿也要按吨买书：850吨纸书运往美国，人类还要一页页读吗？", "summary": "一边是约100亿元版权和解与850吨纸书跨洋运往美国，一边是AI十分钟就能讲完一本名著。拆开商业账本、古卷原件与人类理解的边界。", "top_comment": "你有没有哪本书，年轻时怎么也读不懂，后来再翻开却突然读懂了？或者你平时怎么搭配用AI和纸质书？评论区聊聊！", "moments": "赔100亿也要按吨买书：850吨纸书运往美国，AI巨头抢着扫纸质书，我们还需要自己一页页读吗？从版权账本、公元270年《道德经》残卷到三步慢读法，周一早茶5分钟。"};
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2200);
+}
+async function copyText(id, msg) {
+  const text = document.getElementById(id).textContent.trim();
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast(msg);
+  } catch(e) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    showToast(msg);
+  }
+}
+async function copyRich(mode) {
+  const node = mode === 'primary' ? document.getElementById('preview-box') : document.getElementById('hidden-backup');
+  const htmlStr = node.innerHTML;
+  try {
+    if (window.ClipboardItem) {
+      const blobHtml = new Blob([htmlStr], {type: 'text/html'});
+      const blobText = new Blob([node.innerText], {type: 'text/plain'});
+      await navigator.clipboard.write([new ClipboardItem({'text/html': blobHtml, 'text/plain': blobText})]);
+      showToast('正文已复制！直接去公众号后台 Ctrl+V 粘贴');
+      return;
+    }
+  } catch(e) {}
+  const range = document.createRange();
+  range.selectNodeContents(node);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+  document.execCommand('copy');
+  sel.removeAllRanges();
+  showToast('正文已复制！直接去公众号后台 Ctrl+V 粘贴');
+}
+</script>
+</body>
+</html>
