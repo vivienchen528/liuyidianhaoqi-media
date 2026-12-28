@@ -3,48 +3,48 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>周二12/29 v3终定稿 10秒发布台 · AI盯上50多家支付机构，银行账户出事，存款保险兜底吗？</title>
+<title>周二12/29 v4终定稿 10秒发布台 · AI盯上50多家支付机构，银行账户出事，存款保险兜底吗？</title>
 <style>
   *{box-sizing:border-box}
-  body{margin:0;background:#EEECE6;color:#1F3647;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;padding:20px 14px 60px}
+  body{margin:0;background:#E8EAEC;color:#202326;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;padding:20px 14px 60px}
   .wrap{max-width:960px;margin:0 auto}
-  .hero{background:linear-gradient(135deg,#1A2E3D,#274459);color:#FAF8F4;border-radius:14px;padding:24px 26px;margin-bottom:18px;border-bottom:4px solid #C4923E}
+  .hero{background:linear-gradient(135deg,#25282B,#363A3F);color:#F4F5F6;border-radius:14px;padding:24px 26px;margin-bottom:18px;border-bottom:4px solid #B53D2A}
   .hero h1{margin:0 0 8px;font-size:21px;line-height:1.4}
-  .hero p{margin:0;font-size:13.5px;color:#D4E0E8;line-height:1.7}
-  .tag{display:inline-block;border:1px solid #C4923E;color:#E6C27A;font-size:12px;font-weight:700;padding:3px 10px;margin-bottom:10px;letter-spacing:0.8px}
-  .panel{background:#fff;border:1px solid #DFD9CE;border-radius:12px;padding:18px 20px;margin-bottom:18px}
-  .panel h2{margin:0 0 12px;font-size:16px;color:#1F3647}
-  .meta-row{display:grid;grid-template-columns:132px 1fr 110px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #EFECE5}
+  .hero p{margin:0;font-size:13.5px;color:#CFD4D9;line-height:1.7}
+  .tag{display:inline-block;border:1px solid #8A9096;color:#E6EAEF;font-size:12px;font-weight:700;padding:3px 10px;margin-bottom:10px;letter-spacing:0.8px}
+  .panel{background:#fff;border:1px solid #DCDEE2;border-radius:12px;padding:18px 20px;margin-bottom:18px}
+  .panel h2{margin:0 0 12px;font-size:16px;color:#202326}
+  .meta-row{display:grid;grid-template-columns:132px 1fr 110px;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #ECEEF0}
   .meta-row:last-child{border-bottom:none}
-  .meta-k{font-size:13px;font-weight:700;color:#B85337}
-  .meta-v{font-size:14px;color:#1D242C;line-height:1.6}
+  .meta-k{font-size:13px;font-weight:700;color:#B53D2A}
+  .meta-v{font-size:14px;color:#1E2124;line-height:1.6}
   @media (max-width:600px){
     .meta-row{grid-template-columns:1fr;gap:6px;padding:12px 0}
     .meta-row .btn{justify-self:start}
   }
-  .btn{border:none;border-radius:6px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer;background:#1F3647;color:#FAF8F4;transition:.15s}
-  .btn:hover{background:#2B4A61}
-  .btn.red{background:#B85337;color:#fff}
-  .btn.red:hover{background:#994129}
+  .btn{border:none;border-radius:6px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer;background:#2E3236;color:#F4F5F6;transition:.15s}
+  .btn:hover{background:#41474D}
+  .btn.red{background:#B53D2A;color:#fff}
+  .btn.red:hover{background:#943020}
   .btn.big{padding:13px 22px;font-size:15px;border-radius:8px}
   .btn-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
-  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1F3647;color:#E6C27A;padding:10px 20px;border-radius:6px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:99}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#2E3236;color:#FFFFFF;padding:10px 20px;border-radius:6px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:99;border-bottom:2px solid #B53D2A}
   .toast.show{opacity:1}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-  .asset-card{background:#FAF8F4;border:1px solid #DFD9CE;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px}
-  .asset-title{font-size:12.5px;font-weight:700;color:#1F3647;line-height:1.45}
-  .asset-card img{width:100%;height:150px;object-fit:contain;background:#fff;border:1px solid #DFD9CE}
-  .dl-btn{text-align:center;text-decoration:none;background:#1F3647;color:#FAF8F4;font-size:12.5px;font-weight:700;padding:7px;border-radius:5px}
-  .preview-shell{max-width:390px;margin:0 auto;border:1px solid #DFD9CE;border-radius:14px;overflow:hidden;background:#FAF8F4;box-shadow:0 8px 24px rgba(31,54,71,0.12)}
-  .tip{font-size:12.5px;color:#3E4A54;background:#FAF8F4;border-left:3.5px solid #B85337;padding:10px 12px;line-height:1.7;margin-top:12px}
+  .asset-card{background:#F4F5F6;border:1px solid #DCDEE2;border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px}
+  .asset-title{font-size:12.5px;font-weight:700;color:#202326;line-height:1.45}
+  .asset-card img{width:100%;height:150px;object-fit:contain;background:#fff;border:1px solid #DCDEE2}
+  .dl-btn{text-align:center;text-decoration:none;background:#2E3236;color:#F4F5F6;font-size:12.5px;font-weight:700;padding:7px;border-radius:5px}
+  .preview-shell{max-width:390px;margin:0 auto;border:1px solid #DCDEE2;border-radius:14px;overflow:hidden;background:#F4F5F6;box-shadow:0 8px 24px rgba(32,35,38,0.12)}
+  .tip{font-size:12.5px;color:#42484F;background:#F4F5F6;border-left:3.5px solid #B53D2A;padding:10px 12px;line-height:1.7;margin-top:12px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="hero">
-    <span class="tag">周二 12/29 07:36 v3 终定稿 · 真实巨型机械金库门封面 × 纽约客钢笔内文插画 × 90/8/2 零警告扁平 DOM</span>
+    <span class="tag">周二 12/29 07:36 v4 终定稿 · 清水混凝土灰 #2E3236 × 冷雾美术白 #F4F5F6 × 朱砂封印红 #B53D2A</span>
     <h1>AI盯上50多家支付机构，银行账户出事，存款保险兜底吗？</h1>
-    <p>v3 实机高冲击终定稿：锁定真摄影封面（巨型圆形机械钢门无痕消反光精修 × 深石板蓝白金撞色巨字，0 AI 感、手机端一秒抓眼）＋ 正文第 01 节无缝融纸纽约客细钢笔《金库门与墙角红线》＋ 手机端 4 列大字实证矩阵 ＋ 费城联储零反光金库实景 ＋ 竖向三层权限分界图 ＋ 桑贝小插画典藏书签 ＋ 舒展纸刊版权页二维码卡。</p>
+    <p>商业深观察招牌冷建筑母本：90% 冷雾美术白 #F4F5F6 × 8% 清水混凝土炭灰 #2E3236 × 2% 清水银灰 #8A9096 / 朱砂封印红 #B53D2A（0 深蓝、0 暖黄牛皮纸底）；锁定真实巨型机械金库门精修封面 ＋ 正文第 01 节冷雾白无缝融纸纽约客插画 ＋ 4 列手机大字实证矩阵 ＋ 费城联储零反光金库 ＋ 竖向分界图 ＋ 桑贝小插画典藏书签 ＋ 无句号版权页二维码卡。</p>
   </div>
 
   <div class="panel">
@@ -100,52 +100,52 @@
   </div>
 
   <div class="panel">
-    <h2>③ 全套 v3 1800px–2160px @ 300 DPI 高清成图（点击下载原图）</h2>
+    <h2>③ 全套 v4 清水混凝土灰 1800px–2160px @ 300 DPI 高清成图（点击下载原图）</h2>
     <div class="grid">
     <div class="asset-card">
-      <div class="asset-title">锁定主封（2.35:1 · 真实巨型机械金库门精修 × 白金撞色巨字）</div>
-      <img src="img/tue1229_v4_1_vault_right_235x1_verify.jpg?v=3" alt="锁定主封 2.35:1"/>
-      <a class="dl-btn" href="img/tue1229_v4_1_vault_right_235x1_verify.jpg?v=3" download="tue1229_v4_1_vault_right_235x1_verify.jpg">↓ 下载高清原图</a>
+      <div class="asset-title">锁定主封（2.35:1 · 清水混凝土灰 × 真实巨型机械钢门）</div>
+      <img src="img/tue1229_v5_concrete_235x1_verify.jpg?v=4" alt="锁定主封 2.35:1"/>
+      <a class="dl-btn" href="img/tue1229_v5_concrete_235x1_verify.jpg?v=4" download="tue1229_v5_concrete_235x1_verify.jpg">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
       <div class="asset-title">锁定方封（1:1 朋友圈缩略图 · 1800×1800 @ 300 DPI）</div>
-      <img src="img/tue1229_v4_1_vault_right_1800x1800.jpg?v=3" alt="锁定方封 1:1"/>
-      <a class="dl-btn" href="img/tue1229_v4_1_vault_right_1800x1800.jpg?v=3" download="tue1229_v4_1_vault_right_1800x1800.jpg">↓ 下载高清原图</a>
+      <img src="img/tue1229_v5_concrete_1800x1800.jpg?v=4" alt="锁定方封 1:1"/>
+      <a class="dl-btn" href="img/tue1229_v5_concrete_1800x1800.jpg?v=4" download="tue1229_v5_concrete_1800x1800.jpg">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">顶栏三色彩条（1800×18 · 石板蓝/印泥陶褐/古黄铜金）</div>
-      <img src="img/top_rule_00.png?v=3" alt="顶栏三色彩条"/>
-      <a class="dl-btn" href="img/top_rule_00.png?v=3" download="top_rule_00.png">↓ 下载高清原图</a>
+      <div class="asset-title">顶栏三色彩条（1800×18 · 炭灰/清水银灰/朱砂红）</div>
+      <img src="img/top_rule_00_v5.png?v=4" alt="顶栏三色彩条"/>
+      <a class="dl-btn" href="img/top_rule_00_v5.png?v=4" download="top_rule_00_v5.png">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 1 · 纽约客细钢笔原创插画（核心金库与外围接口线 · design by Vivi）</div>
-      <img src="img/illus_01_vault_cable_v2.png?v=3" alt="纽约客细钢笔原创插画"/>
-      <a class="dl-btn" href="img/illus_01_vault_cable_v2.png?v=3" download="illus_01_vault_cable_v2.png">↓ 下载高清原图</a>
+      <div class="asset-title">图 1 · 纽约客细钢笔原创插画（冷雾白无缝融纸 · design by Vivi）</div>
+      <img src="img/illus_01_vault_cable_v5.png?v=4" alt="纽约客细钢笔原创插画"/>
+      <a class="dl-btn" href="img/illus_01_vault_cable_v5.png?v=4" download="illus_01_vault_cable_v5.png">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 1 · 旗舰实证图 v2（4 列大字手机可读 · 纯人民币）</div>
-      <img src="img/chart_01_bank_risk_matrix_v2.png?v=3" alt="图 1 旗舰实证图 v2"/>
-      <a class="dl-btn" href="img/chart_01_bank_risk_matrix_v2.png?v=3" download="chart_01_bank_risk_matrix_v2.png">↓ 下载高清原图</a>
+      <div class="asset-title">图 2 · 旗舰实证矩阵（冷雾白 × 建筑炭灰 × 朱砂红）</div>
+      <img src="img/chart_01_bank_risk_matrix_v5.png?v=4" alt="旗舰实证矩阵"/>
+      <a class="dl-btn" href="img/chart_01_bank_risk_matrix_v5.png?v=4" download="chart_01_bank_risk_matrix_v5.png">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 2 · 费城联储机械金库高清实景（2160×1380 零反光）</div>
-      <img src="img/plate_02_vault_door_clean.jpg?v=3" alt="图 2 费城联储机械金库实景"/>
-      <a class="dl-btn" href="img/plate_02_vault_door_clean.jpg?v=3" download="plate_02_vault_door_clean.jpg">↓ 下载高清原图</a>
+      <div class="asset-title">图 3 · 费城联储机械金库高清实景（2160×1380 零反光）</div>
+      <img src="img/plate_02_vault_door_clean_v5.jpg?v=4" alt="费城联储机械金库实景"/>
+      <a class="dl-btn" href="img/plate_02_vault_door_clean_v5.jpg?v=4" download="plate_02_vault_door_clean_v5.jpg">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 3 · 竖向三层权限分界图 v2（手机端字号放大 2.2 倍）</div>
-      <img src="img/diagram_03_permission_boundary_v2.png?v=3" alt="图 3 竖向三层权限分界图 v2"/>
-      <a class="dl-btn" href="img/diagram_03_permission_boundary_v2.png?v=3" download="diagram_03_permission_boundary_v2.png">↓ 下载高清原图</a>
+      <div class="asset-title">图 4 · 竖向三层权限分界图（手机端字号放大 2.2 倍）</div>
+      <img src="img/diagram_03_permission_boundary_v5.png?v=4" alt="竖向三层权限分界图"/>
+      <a class="dl-btn" href="img/diagram_03_permission_boundary_v5.png?v=4" download="diagram_03_permission_boundary_v5.png">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 4 · 桑贝小插画典藏自查书签 v2（近 4:3 · design by Vivi）</div>
-      <img src="img/bookmark_04_account_guard_v2.png?v=3" alt="图 4 典藏自查书签 v2"/>
-      <a class="dl-btn" href="img/bookmark_04_account_guard_v2.png?v=3" download="bookmark_04_account_guard_v2.png">↓ 下载高清原图</a>
+      <div class="asset-title">图 5 · 桑贝小插画典藏自查书签（冷雾白无缝融纸 · design by Vivi）</div>
+      <img src="img/bookmark_04_account_guard_v5.png?v=4" alt="典藏自查书签"/>
+      <a class="dl-btn" href="img/bookmark_04_account_guard_v5.png?v=4" download="bookmark_04_account_guard_v5.png">↓ 下载高清原图</a>
     </div>
     <div class="asset-card">
-      <div class="asset-title">图 5 · 舒展纸刊版权页二维码卡 v2（无句号 · 可换名片）</div>
-      <img src="img/qr_05_bank_security_colophon_v2.png?v=3" alt="图 5 纸刊版权页二维码卡 v2"/>
-      <a class="dl-btn" href="img/qr_05_bank_security_colophon_v2.png?v=3" download="qr_05_bank_security_colophon_v2.png">↓ 下载高清原图</a>
+      <div class="asset-title">图 6 · 舒展纸刊版权页二维码卡（无句号 · 可换名片）</div>
+      <img src="img/qr_05_bank_security_colophon_v5.png?v=4" alt="纸刊版权页二维码卡"/>
+      <a class="dl-btn" href="img/qr_05_bank_security_colophon_v5.png?v=4" download="qr_05_bank_security_colophon_v5.png">↓ 下载高清原图</a>
     </div>
     </div>
   </div>
@@ -153,142 +153,142 @@
   <div class="panel">
     <h2>④ 390px 微信手机端 1:1 实时纸刊排版预览</h2>
     <div class="preview-shell" id="preview-box"><p style="margin:0;padding:0;line-height:0;font-size:0;">&#8203;</p>
-<section data-role="outer" style="background-color:#FAF8F4;padding:18px 16px 26px 16px;color:#1D242C;font-size:15.5px;line-height:1.86;letter-spacing:0.35px;">
-<p style="margin:0 0 14px 0;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/top_rule_00.png?v=3" data-key="top_rule_00.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 18px 0;padding:11px 13px;background-color:#FFFFFF;border-left:3.5px solid #1F3647;border-top:1px solid #DFD9CE;border-right:1px solid #DFD9CE;border-bottom:1px solid #DFD9CE;font-size:13.5px;line-height:1.7;color:#46525C;"><strong style="color:#1F3647;font-weight:700;">周二商业深观察</strong>｜十天前那篇《马赛克》还在讨论 AI 还原聊天截图，这几天 AI 已经盯上了企业支付接口与全球多家金融机构。这篇不贩卖恐慌，用全球四份一手公告帮你分清服务停摆、信息泄露和资金盗转三件事，看懂存款保险到底保什么，文末留 3 个遇异常就能用的自查动作。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">十天前，我们刚聊完大模型九分钟还原重度聊天马赛克。当时很多人觉得，那不过是极客圈里炫技的隐私测试。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">没想到才过一周多，战火已经从聊天截图烧到了真金白银的金融接口。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">如果今天早上，你突然发现自己的网银打不开，第一反应会是什么？大多数人大概不会去想服务器维护，而是心头一紧，立刻去想账户里攒下的存款。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月下旬，新加坡一家大银行真的遇上了这一幕。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 25 日，马来亚银行在新加坡的业务突然限制了网页网银访问。不过，当时客户的手机银行、银行卡和自动柜员机依然可以正常使用。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">两天后的 12 月 27 日，银行公布最新进展，约 <strong style="color:#1F3647;font-weight:700;">1,160 名</strong> 客户涉及未授权活动，其中 <strong style="color:#1F3647;font-weight:700;">138 人</strong> 发生未授权资金转移，总额约 <strong style="color:#1F3647;font-weight:700;">117 万元</strong>。银行承诺赔偿相关损失，但调查仍在继续，也未确认是否有 AI 参与。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">同一家银行，同一场风波，有人只是网页一时进不去，有人账户却真的出现了异常划转。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">网页关了，账户里的钱就一定没了吗？反过来，页面一切正常，资金就绝对安全吗？</strong></p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">01</span>国内 50 多家机构遇袭，别把外围接口当成银行核心失守</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">几乎就在同一时间，国内财经媒体也爆出一则重磅消息。财新 12 月 26 日援引多位支付行业人士称，<strong style="color:#1F3647;font-weight:700;">50 多家</strong> 第三方支付机构的银企直联结算端口遭遇借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 28 日，多家银行发布企业账户资金安全风险提示，不少企业财务甚至连夜排查前置机和权限。一时间，很多人开始担心自己手机里的个人存款。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">在我看来，面对这类突发新闻，<strong style="color:#1F3647;font-weight:700;">最先要避开的误区，就是把企业办公系统接口和个人银行核心系统混为一谈</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这次国内披露的攻击路径，主要集中在企业侧的办公和财务连接端口，并不意味着几十家银行的核心账务防火墙被攻破，和每个人日常使用的个人手机银行属于完全不同的业务场景。</p>
-<p style="margin:14px 0 16px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/illus_01_vault_cable_v2.png?v=3" data-key="illus_01_vault_cable_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">要想不被碎片消息带着跑，只需把所有金融安全新闻拆成 <strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">三个彼此独立的问题</span></strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">先看服务还能不能正常使用。</strong> 2024 年，网安公司 CrowdStrike 一次软件更新缺陷导致全球约 <strong style="color:#1F3647;font-weight:700;">850 万台</strong> 电脑蓝屏停摆，官方明确那与恶意攻击无关。网页打不开，可能是普通故障，也可能是银行主动拉闸止损。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">再看个人信息有没有被读取或带走。</strong> 12 月新加坡一家大型医疗机构披露约 110 万人行政资料遭未授权访问，但病历和银行卡数据物理隔离、并未波及。信息被看到，不等于钱被转走。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">最后才看账户里有没有出现未经本人授权的真实划转。</strong></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">信息安全经典框架早就把保密性、完整性和可用性严格区分。这三件事可能同时发生，但任何一件都不能直接替代另外两件。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">02</span>全球四家机构对照：网银停了、钱还在，还是自有资金受损？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">把视线拉到全球，12 月短短几周内，美、法、印、新四地接连披露金融安全事件，放在一起看，反差极其耐人寻味。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月初，美国大型养老金融集团 Principal Financial 监测到异常后，主动关闭了部分线上系统。在北美投资社区里，临近退休的客户焦虑地讨论年底账户无法登录该怎么办。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">公司首席执行官 12 月 16 日接受媒体采访时坦言，有迹象显示 AI 参与了这次攻击，但强调并非最终结论。实际上，期间退休金发放和核心资产管理照常运转，随后监管披露也确认客户已恢复登录和交易。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月底，印度 Axis Bank 向交易所通报发现安全事件，初步评估其银行业务、数字服务和支付通道均未中断。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">反差更大的是法国 Crédit Mutuel Arkéa 银行。它在 12 月向投资者披露，11 月的安全事件造成的是 <strong style="color:#1F3647;font-weight:700;">银行自有资金</strong> 受损，具体净额仍在核算，而 <strong style="color:#1F3647;font-weight:700;">客户资产并未受到影响</strong>。</p>
-<section style="background-color:#1F3647;color:#FFFFFF;padding:16px 16px 14px 16px;margin:18px 0;border-bottom:3.5px solid #C4923E;"><p style="margin:0 0 8px 0;font-size:15.5px;line-height:1.7;font-weight:700;color:#FFFFFF;">“ 看到一个打不开的网银页面，不足以证明钱的去向。把服务中断、数据泄露与资金盗转混为一谈，才是焦虑跑过事实的真正原因。</p><p style="margin:0;font-size:11.5px;color:#E6C27A;text-align:right;letter-spacing:0.8px;">留一点好奇 · 周二商业深观察</p></section>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/chart_01_bank_risk_matrix_v2.png?v=3" data-key="chart_01_bank_risk_matrix_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">2026 年 11–12 月四家金融机构官方披露矩阵与新加坡马来亚银行三层状态边界。留一点好奇 整理制图</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">放在同一张对照表里就能看清，金融系统出状况时，服务暂停、客户资金损失和机构自有资金损失，从来是三笔必须分开算的账。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">03</span>AI 到底改变了什么？安全正在变成一门千亿成本账</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">那 AI 在这波风波里，究竟扮演了什么角色？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">德国安全咨询机构 Corporate Trust 统计显示，截至 2026 年 12 月 16 日，全球已公开披露 <strong style="color:#1F3647;font-weight:700;">970 起</strong> AI 参与的网络攻击，比 2025 年全年暴涨 <strong style="color:#1F3647;font-weight:700;">15.7 倍</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">网安研究机构 Group-IB 也在 12 月 10 日发布报告，8 月至 12 月初观测到 <strong style="color:#1F3647;font-weight:700;">54 家</strong> 金融机构出现 AI 自动化探测或入侵迹象，其中确认系统遭入侵的包括 6 家银行和 9 家支付公司。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">注意，这绝非说明全球已有 54 家银行失窃，但它清晰指向了一个拐点。新加坡网络安全局在 12 月 23 日致企业负责人的公开信里点明，<strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">AI 彻底改写了网络攻防的速度、规模与经济成本</span></strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">过去找一个老旧接口漏洞、写一段绕过检测的脚本，需要资深团队耗费数周；如今借助自动化工具，批量试探的边际成本趋近于零。</p>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="2160" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/plate_02_vault_door_clean.jpg?v=3" data-key="plate_02_vault_door_clean.jpg" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">传统银行金库靠厚重机械钢门守住核心，而 AI 时代的薄弱点往往藏在外部接口与自动化权限链条里。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这笔成本账，正迅速传导到华尔街和全球资本市场。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">英国《金融时报》12 月下旬报道，多家美国大银行正把原本用于业务升级的科技预算，紧急挪向网络安全防线。一旦系统被迫停摆，机构赔付的远不止账面资金，还包括合规调查、业务停顿与漫长的信誉修复。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">反过来，安全本身也长成了一门大生意。龙头 CrowdStrike 截至 2026 年 10 月底，年经常性收入已达约 <strong style="color:#1F3647;font-weight:700;">420 亿元</strong>，同比增 <strong style="color:#1F3647;font-weight:700;">27%</strong>。Gartner 更预计，2027 年全球 AI 网安支出将逼近 <strong style="color:#1F3647;font-weight:700;">5,760 亿元</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">需要保持一份商业清醒，这些收入在 12 月风波前就已形成，不能直接用来追捧某一只安全概念股。真正决定安全厂商长期价值的，是能否在攻防提速的时代交付可验证的恢复能力，而不仅仅是热搜里的情绪溢价。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">04</span>存款保险真能兜底吗？保护钱和保护权限是两套逻辑</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 15 日，美国参议院银行委员会听证会上，议员直接追问监管者，接连不断的网络攻击新闻下，储户的钱到底安不安全？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这里藏着一个几乎人人都容易搞混的常识。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">无论是美国的联邦存款保险，还是中国的存款保险条例，<strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">存款保险的基本职责，是在受保银行倒闭破产时对合格存款进行偿付</span></strong>，它并不为每一笔账户诈骗或未授权盗转直接买单。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">如果账户真的发生未经本人授权的电子划转，究竟由谁承担责任、能不能全额追回，要依据交易规则、身份核验记录、报案时效与具体过错来判定。这也是为什么新加坡马来亚银行此次主动承诺赔付，属于个案处置，不能直接推演成所有情况都会自动兜底。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">对于正在拥抱 AI 的企业，逻辑一模一样。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">让 AI 自动汇总财务报表、比对发票、标记异常流水，这是 <strong style="color:#1F3647;font-weight:700;">提效权限</strong>；允许它直接修改系统代码、绕过人工审批下发大额划款指令，这是 <strong style="color:#1F3647;font-weight:700;">资金处置权限</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">美国货币监理署 2026 年 11 月发布的银行 AI 监管指引说得很透彻，评估风险不能只看模型有多聪明，必须盯死可能后果、自主权限与人工监督三条线。</p>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/diagram_03_permission_boundary_v2.png?v=3" data-key="diagram_03_permission_boundary_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">低风险事务交给自动化提速，大额划转与核心权限必须守住银行侧限额与人工独立复核。留一点好奇 整理制图</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">在我看来，从十天前的聊天马赛克到今天的企业银企直联，背后的底层铁律其实没有变。<strong style="color:#1F3647;font-weight:700;">真正高级的自动化，绝不意味着把所有开关交出去无人看管；机器负责跑在效率线上，人必须死死握住最后一道不可逆的授权阀门。</strong></p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">05</span>屏幕打不开时，先守住这 3 个实在动作</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">行为经济学家卡尼曼与特沃斯基早就指出，人类面对潜在损失时，心理痛感远强于同等收益带来的愉悦。当屏幕突然报错、资金一时看不见，大脑会自动跳到最坏的结局。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">我们不必忽视 AI 带来的新风险，也绝不必被一条不完整的弹窗吓乱阵脚。如果某天真的碰到网银异常，直接照着做这 <strong style="color:#1F3647;font-weight:700;">3 个实在动作</strong> 就够了。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第一，绝不点陌生“解冻”或“协助退款”链接。</strong> 任何自称客服发来的恢复入口都直接忽略，永远自己手动打开银行官方软件，或拨打银行卡背面印着的官方电话核实。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第二，第一时间核对流水与余额。</strong> 只要发现未经本人授权的真实交易，立刻联系开户银行走官方挂失与冻结通道，留存完整截图、短信和通话记录，必要时同步报警。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第三，把验证码和授权关死在自己手里。</strong> 不向任何人透露密码、动态口令或陌生设备确认请求，涉及赔付与责任只看官方书面业务规则，不轻信任何口头保证。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">保护金融基础设施的韧性，是银行与监管必须扛起的重责；而在 AI 把一切都越推越快的时代，<strong style="color:#1F3647;font-weight:700;">看清服务、数据、资金的边界，握紧属于自己的最后一道授权开关，才是每个储户最稳的护城河。</strong></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">网银一时打不开，先别急着慌。把三件事分清楚，你心里自然就有底了。</p>
-<p style="margin:18px 0 12px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/bookmark_04_account_guard_v2.png?v=3" data-key="bookmark_04_account_guard_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:10px 0 0 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/qr_05_bank_security_colophon_v2.png?v=3" data-key="qr_05_bank_security_colophon_v2.png" style="width:100%;height:auto;display:block;"/></p>
+<section data-role="outer" style="background-color:#F4F5F6;padding:18px 16px 26px 16px;color:#1E2124;font-size:15.5px;line-height:1.86;letter-spacing:0.35px;">
+<p style="margin:0 0 14px 0;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/top_rule_00_v5.png?v=4" data-key="top_rule_00_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 18px 0;padding:11px 13px;background-color:#FFFFFF;border-left:3.5px solid #2E3236;border-top:1px solid #DCDEE2;border-right:1px solid #DCDEE2;border-bottom:1px solid #DCDEE2;font-size:13.5px;line-height:1.7;color:#4B5158;"><strong style="color:#202326;font-weight:700;">周二商业深观察</strong>｜十天前那篇《马赛克》还在讨论 AI 还原聊天截图，这几天 AI 已经盯上了企业支付接口与全球多家金融机构。这篇不贩卖恐慌，用全球四份一手公告帮你分清服务停摆、信息泄露和资金盗转三件事，看懂存款保险到底保什么，文末留 3 个遇异常就能用的自查动作。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">十天前，我们刚聊完大模型九分钟还原重度聊天马赛克。当时很多人觉得，那不过是极客圈里炫技的隐私测试。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">没想到才过一周多，战火已经从聊天截图烧到了真金白银的金融接口。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">如果今天早上，你突然发现自己的网银打不开，第一反应会是什么？大多数人大概不会去想服务器维护，而是心头一紧，立刻去想账户里攒下的存款。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月下旬，新加坡一家大银行真的遇上了这一幕。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 25 日，马来亚银行在新加坡的业务突然限制了网页网银访问。不过，当时客户的手机银行、银行卡和自动柜员机依然可以正常使用。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">两天后的 12 月 27 日，银行公布最新进展，约 <strong style="color:#202326;font-weight:700;">1,160 名</strong> 客户涉及未授权活动，其中 <strong style="color:#202326;font-weight:700;">138 人</strong> 发生未授权资金转移，总额约 <strong style="color:#202326;font-weight:700;">117 万元</strong>。银行承诺赔偿相关损失，但调查仍在继续，也未确认是否有 AI 参与。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">同一家银行，同一场风波，有人只是网页一时进不去，有人账户却真的出现了异常划转。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">网页关了，账户里的钱就一定没了吗？反过来，页面一切正常，资金就绝对安全吗？</strong></p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">01</span>国内 50 多家机构遇袭，别把外围接口当成银行核心失守</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">几乎就在同一时间，国内财经媒体也爆出一则重磅消息。财新 12 月 26 日援引多位支付行业人士称，<strong style="color:#202326;font-weight:700;">50 多家</strong> 第三方支付机构的银企直联结算端口遭遇借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 28 日，多家银行发布企业账户资金安全风险提示，不少企业财务甚至连夜排查前置机和权限。一时间，很多人开始担心自己手机里的个人存款。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">在我看来，面对这类突发新闻，<strong style="color:#202326;font-weight:700;">最先要避开的误区，就是把企业办公系统接口和个人银行核心系统混为一谈</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这次国内披露的攻击路径，主要集中在企业侧的办公和财务连接端口，并不意味着几十家银行的核心账务防火墙被攻破，和每个人日常使用的个人手机银行属于完全不同的业务场景。</p>
+<p style="margin:14px 0 16px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/illus_01_vault_cable_v5.png?v=4" data-key="illus_01_vault_cable_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">要想不被碎片消息带着跑，只需把所有金融安全新闻拆成 <strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">三个彼此独立的问题</span></strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">先看服务还能不能正常使用。</strong> 2024 年，网安公司 CrowdStrike 一次软件更新缺陷导致全球约 <strong style="color:#202326;font-weight:700;">850 万台</strong> 电脑蓝屏停摆，官方明确那与恶意攻击无关。网页打不开，可能是普通故障，也可能是银行主动拉闸止损。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">再看个人信息有没有被读取或带走。</strong> 12 月新加坡一家大型医疗机构披露约 110 万人行政资料遭未授权访问，但病历和银行卡数据物理隔离、并未波及。信息被看到，不等于钱被转走。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">最后才看账户里有没有出现未经本人授权的真实划转。</strong></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">信息安全经典框架早就把保密性、完整性和可用性严格区分。这三件事可能同时发生，但任何一件都不能直接替代另外两件。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">02</span>全球四家机构对照：网银停了、钱还在，还是自有资金受损？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">把视线拉到全球，12 月短短几周内，美、法、印、新四地接连披露金融安全事件，放在一起看，反差极其耐人寻味。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月初，美国大型养老金融集团 Principal Financial 监测到异常后，主动关闭了部分线上系统。在北美投资社区里，临近退休的客户焦虑地讨论年底账户无法登录该怎么办。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">公司首席执行官 12 月 16 日接受媒体采访时坦言，有迹象显示 AI 参与了这次攻击，但强调并非最终结论。实际上，期间退休金发放和核心资产管理照常运转，随后监管披露也确认客户已恢复登录和交易。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月底，印度 Axis Bank 向交易所通报发现安全事件，初步评估其银行业务、数字服务和支付通道均未中断。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">反差更大的是法国 Crédit Mutuel Arkéa 银行。它在 12 月向投资者披露，11 月的安全事件造成的是 <strong style="color:#202326;font-weight:700;">银行自有资金</strong> 受损，具体净额仍在核算，而 <strong style="color:#202326;font-weight:700;">客户资产并未受到影响</strong>。</p>
+<section style="background-color:#2E3236;color:#FFFFFF;padding:16px 16px 14px 16px;margin:18px 0;border-bottom:3.5px solid #B53D2A;"><p style="margin:0 0 8px 0;font-size:15.5px;line-height:1.7;font-weight:700;color:#FFFFFF;">“ 看到一个打不开的网银页面，不足以证明钱的去向。把服务中断、数据泄露与资金盗转混为一谈，才是焦虑跑过事实的真正原因。</p><p style="margin:0;font-size:11.5px;color:#C8CDD2;text-align:right;letter-spacing:0.8px;">留一点好奇 · 周二商业深观察</p></section>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/chart_01_bank_risk_matrix_v5.png?v=4" data-key="chart_01_bank_risk_matrix_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">2026 年 11–12 月四家金融机构官方披露矩阵与新加坡马来亚银行三层状态边界。留一点好奇 整理制图</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">放在同一张对照表里就能看清，金融系统出状况时，服务暂停、客户资金损失和机构自有资金损失，从来是三笔必须分开算的账。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">03</span>AI 到底改变了什么？安全正在变成一门千亿成本账</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">那 AI 在这波风波里，究竟扮演了什么角色？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">德国安全咨询机构 Corporate Trust 统计显示，截至 2026 年 12 月 16 日，全球已公开披露 <strong style="color:#202326;font-weight:700;">970 起</strong> AI 参与的网络攻击，比 2025 年全年暴涨 <strong style="color:#202326;font-weight:700;">15.7 倍</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">网安研究机构 Group-IB 也在 12 月 10 日发布报告，8 月至 12 月初观测到 <strong style="color:#202326;font-weight:700;">54 家</strong> 金融机构出现 AI 自动化探测或入侵迹象，其中确认系统遭入侵的包括 6 家银行和 9 家支付公司。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">注意，这绝非说明全球已有 54 家银行失窃，但它清晰指向了一个拐点。新加坡网络安全局在 12 月 23 日致企业负责人的公开信里点明，<strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">AI 彻底改写了网络攻防的速度、规模与经济成本</span></strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">过去找一个老旧接口漏洞、写一段绕过检测的脚本，需要资深团队耗费数周；如今借助自动化工具，批量试探的边际成本趋近于零。</p>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="2160" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/plate_02_vault_door_clean_v5.jpg?v=4" data-key="plate_02_vault_door_clean_v5.jpg" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">传统银行金库靠厚重机械钢门守住核心，而 AI 时代的薄弱点往往藏在外部接口与自动化权限链条里。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这笔成本账，正迅速传导到华尔街和全球资本市场。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">英国《金融时报》12 月下旬报道，多家美国大银行正把原本用于业务升级的科技预算，紧急挪向网络安全防线。一旦系统被迫停摆，机构赔付的远不止账面资金，还包括合规调查、业务停顿与漫长的信誉修复。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">反过来，安全本身也长成了一门大生意。龙头 CrowdStrike 截至 2026 年 10 月底，年经常性收入已达约 <strong style="color:#202326;font-weight:700;">420 亿元</strong>，同比增 <strong style="color:#202326;font-weight:700;">27%</strong>。Gartner 更预计，2027 年全球 AI 网安支出将逼近 <strong style="color:#202326;font-weight:700;">5,760 亿元</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">需要保持一份商业清醒，这些收入在 12 月风波前就已形成，不能直接用来追捧某一只安全概念股。真正决定安全厂商长期价值的，是能否在攻防提速的时代交付可验证的恢复能力，而不仅仅是热搜里的情绪溢价。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">04</span>存款保险真能兜底吗？保护钱和保护权限是两套逻辑</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 15 日，美国参议院银行委员会听证会上，议员直接追问监管者，接连不断的网络攻击新闻下，储户的钱到底安不安全？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这里藏着一个几乎人人都容易搞混的常识。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">无论是美国的联邦存款保险，还是中国的存款保险条例，<strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">存款保险的基本职责，是在受保银行倒闭破产时对合格存款进行偿付</span></strong>，它并不为每一笔账户诈骗或未授权盗转直接买单。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">如果账户真的发生未经本人授权的电子划转，究竟由谁承担责任、能不能全额追回，要依据交易规则、身份核验记录、报案时效与具体过错来判定。这也是为什么新加坡马来亚银行此次主动承诺赔付，属于个案处置，不能直接推演成所有情况都会自动兜底。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">对于正在拥抱 AI 的企业，逻辑一模一样。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">让 AI 自动汇总财务报表、比对发票、标记异常流水，这是 <strong style="color:#202326;font-weight:700;">提效权限</strong>；允许它直接修改系统代码、绕过人工审批下发大额划款指令，这是 <strong style="color:#202326;font-weight:700;">资金处置权限</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">美国货币监理署 2026 年 11 月发布的银行 AI 监管指引说得很透彻，评估风险不能只看模型有多聪明，必须盯死可能后果、自主权限与人工监督三条线。</p>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/diagram_03_permission_boundary_v5.png?v=4" data-key="diagram_03_permission_boundary_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">低风险事务交给自动化提速，大额划转与核心权限必须守住银行侧限额与人工独立复核。留一点好奇 整理制图</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">在我看来，从十天前的聊天马赛克到今天的企业银企直联，背后的底层铁律其实没有变。<strong style="color:#202326;font-weight:700;">真正高级的自动化，绝不意味着把所有开关交出去无人看管；机器负责跑在效率线上，人必须死死握住最后一道不可逆的授权阀门。</strong></p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">05</span>屏幕打不开时，先守住这 3 个实在动作</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">行为经济学家卡尼曼与特沃斯基早就指出，人类面对潜在损失时，心理痛感远强于同等收益带来的愉悦。当屏幕突然报错、资金一时看不见，大脑会自动跳到最坏的结局。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">我们不必忽视 AI 带来的新风险，也绝不必被一条不完整的弹窗吓乱阵脚。如果某天真的碰到网银异常，直接照着做这 <strong style="color:#202326;font-weight:700;">3 个实在动作</strong> 就够了。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第一，绝不点陌生“解冻”或“协助退款”链接。</strong> 任何自称客服发来的恢复入口都直接忽略，永远自己手动打开银行官方软件，或拨打银行卡背面印着的官方电话核实。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第二，第一时间核对流水与余额。</strong> 只要发现未经本人授权的真实交易，立刻联系开户银行走官方挂失与冻结通道，留存完整截图、短信和通话记录，必要时同步报警。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第三，把验证码和授权关死在自己手里。</strong> 不向任何人透露密码、动态口令或陌生设备确认请求，涉及赔付与责任只看官方书面业务规则，不轻信任何口头保证。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">保护金融基础设施的韧性，是银行与监管必须扛起的重责；而在 AI 把一切都越推越快的时代，<strong style="color:#202326;font-weight:700;">看清服务、数据、资金的边界，握紧属于自己的最后一道授权开关，才是每个储户最稳的护城河。</strong></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">网银一时打不开，先别急着慌。把三件事分清楚，你心里自然就有底了。</p>
+<p style="margin:18px 0 12px 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/bookmark_04_account_guard_v5.png?v=4" data-key="bookmark_04_account_guard_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:10px 0 0 0;text-align:center;"><img data-w="1800" src="https://vivienchen528.github.io/liuyidianhaoqi-media/2026-12-29-ai-bank-security/img/qr_05_bank_security_colophon_v5.png?v=4" data-key="qr_05_bank_security_colophon_v5.png" style="width:100%;height:auto;display:block;"/></p>
 </section>
 <p style="margin:0;padding:0;line-height:0;font-size:0;">&#8203;</p></div>
   </div>
 </div>
 
 <div id="hidden-backup" style="position:fixed;left:-99999px;top:0;"><p style="margin:0;padding:0;line-height:0;font-size:0;">&#8203;</p>
-<section data-role="outer" style="background-color:#FAF8F4;padding:18px 16px 26px 16px;color:#1D242C;font-size:15.5px;line-height:1.86;letter-spacing:0.35px;">
-<p style="margin:0 0 14px 0;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/top_rule_00.png?v=3" data-key="top_rule_00.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 18px 0;padding:11px 13px;background-color:#FFFFFF;border-left:3.5px solid #1F3647;border-top:1px solid #DFD9CE;border-right:1px solid #DFD9CE;border-bottom:1px solid #DFD9CE;font-size:13.5px;line-height:1.7;color:#46525C;"><strong style="color:#1F3647;font-weight:700;">周二商业深观察</strong>｜十天前那篇《马赛克》还在讨论 AI 还原聊天截图，这几天 AI 已经盯上了企业支付接口与全球多家金融机构。这篇不贩卖恐慌，用全球四份一手公告帮你分清服务停摆、信息泄露和资金盗转三件事，看懂存款保险到底保什么，文末留 3 个遇异常就能用的自查动作。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">十天前，我们刚聊完大模型九分钟还原重度聊天马赛克。当时很多人觉得，那不过是极客圈里炫技的隐私测试。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">没想到才过一周多，战火已经从聊天截图烧到了真金白银的金融接口。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">如果今天早上，你突然发现自己的网银打不开，第一反应会是什么？大多数人大概不会去想服务器维护，而是心头一紧，立刻去想账户里攒下的存款。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月下旬，新加坡一家大银行真的遇上了这一幕。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 25 日，马来亚银行在新加坡的业务突然限制了网页网银访问。不过，当时客户的手机银行、银行卡和自动柜员机依然可以正常使用。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">两天后的 12 月 27 日，银行公布最新进展，约 <strong style="color:#1F3647;font-weight:700;">1,160 名</strong> 客户涉及未授权活动，其中 <strong style="color:#1F3647;font-weight:700;">138 人</strong> 发生未授权资金转移，总额约 <strong style="color:#1F3647;font-weight:700;">117 万元</strong>。银行承诺赔偿相关损失，但调查仍在继续，也未确认是否有 AI 参与。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">同一家银行，同一场风波，有人只是网页一时进不去，有人账户却真的出现了异常划转。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">网页关了，账户里的钱就一定没了吗？反过来，页面一切正常，资金就绝对安全吗？</strong></p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">01</span>国内 50 多家机构遇袭，别把外围接口当成银行核心失守</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">几乎就在同一时间，国内财经媒体也爆出一则重磅消息。财新 12 月 26 日援引多位支付行业人士称，<strong style="color:#1F3647;font-weight:700;">50 多家</strong> 第三方支付机构的银企直联结算端口遭遇借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 28 日，多家银行发布企业账户资金安全风险提示，不少企业财务甚至连夜排查前置机和权限。一时间，很多人开始担心自己手机里的个人存款。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">在我看来，面对这类突发新闻，<strong style="color:#1F3647;font-weight:700;">最先要避开的误区，就是把企业办公系统接口和个人银行核心系统混为一谈</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这次国内披露的攻击路径，主要集中在企业侧的办公和财务连接端口，并不意味着几十家银行的核心账务防火墙被攻破，和每个人日常使用的个人手机银行属于完全不同的业务场景。</p>
-<p style="margin:14px 0 16px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/illus_01_vault_cable_v2.png?v=3" data-key="illus_01_vault_cable_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">要想不被碎片消息带着跑，只需把所有金融安全新闻拆成 <strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">三个彼此独立的问题</span></strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">先看服务还能不能正常使用。</strong> 2024 年，网安公司 CrowdStrike 一次软件更新缺陷导致全球约 <strong style="color:#1F3647;font-weight:700;">850 万台</strong> 电脑蓝屏停摆，官方明确那与恶意攻击无关。网页打不开，可能是普通故障，也可能是银行主动拉闸止损。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">再看个人信息有没有被读取或带走。</strong> 12 月新加坡一家大型医疗机构披露约 110 万人行政资料遭未授权访问，但病历和银行卡数据物理隔离、并未波及。信息被看到，不等于钱被转走。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">最后才看账户里有没有出现未经本人授权的真实划转。</strong></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">信息安全经典框架早就把保密性、完整性和可用性严格区分。这三件事可能同时发生，但任何一件都不能直接替代另外两件。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">02</span>全球四家机构对照：网银停了、钱还在，还是自有资金受损？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">把视线拉到全球，12 月短短几周内，美、法、印、新四地接连披露金融安全事件，放在一起看，反差极其耐人寻味。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月初，美国大型养老金融集团 Principal Financial 监测到异常后，主动关闭了部分线上系统。在北美投资社区里，临近退休的客户焦虑地讨论年底账户无法登录该怎么办。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">公司首席执行官 12 月 16 日接受媒体采访时坦言，有迹象显示 AI 参与了这次攻击，但强调并非最终结论。实际上，期间退休金发放和核心资产管理照常运转，随后监管披露也确认客户已恢复登录和交易。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月底，印度 Axis Bank 向交易所通报发现安全事件，初步评估其银行业务、数字服务和支付通道均未中断。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">反差更大的是法国 Crédit Mutuel Arkéa 银行。它在 12 月向投资者披露，11 月的安全事件造成的是 <strong style="color:#1F3647;font-weight:700;">银行自有资金</strong> 受损，具体净额仍在核算，而 <strong style="color:#1F3647;font-weight:700;">客户资产并未受到影响</strong>。</p>
-<section style="background-color:#1F3647;color:#FFFFFF;padding:16px 16px 14px 16px;margin:18px 0;border-bottom:3.5px solid #C4923E;"><p style="margin:0 0 8px 0;font-size:15.5px;line-height:1.7;font-weight:700;color:#FFFFFF;">“ 看到一个打不开的网银页面，不足以证明钱的去向。把服务中断、数据泄露与资金盗转混为一谈，才是焦虑跑过事实的真正原因。</p><p style="margin:0;font-size:11.5px;color:#E6C27A;text-align:right;letter-spacing:0.8px;">留一点好奇 · 周二商业深观察</p></section>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/chart_01_bank_risk_matrix_v2.png?v=3" data-key="chart_01_bank_risk_matrix_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">2026 年 11–12 月四家金融机构官方披露矩阵与新加坡马来亚银行三层状态边界。留一点好奇 整理制图</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">放在同一张对照表里就能看清，金融系统出状况时，服务暂停、客户资金损失和机构自有资金损失，从来是三笔必须分开算的账。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">03</span>AI 到底改变了什么？安全正在变成一门千亿成本账</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">那 AI 在这波风波里，究竟扮演了什么角色？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">德国安全咨询机构 Corporate Trust 统计显示，截至 2026 年 12 月 16 日，全球已公开披露 <strong style="color:#1F3647;font-weight:700;">970 起</strong> AI 参与的网络攻击，比 2025 年全年暴涨 <strong style="color:#1F3647;font-weight:700;">15.7 倍</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">网安研究机构 Group-IB 也在 12 月 10 日发布报告，8 月至 12 月初观测到 <strong style="color:#1F3647;font-weight:700;">54 家</strong> 金融机构出现 AI 自动化探测或入侵迹象，其中确认系统遭入侵的包括 6 家银行和 9 家支付公司。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">注意，这绝非说明全球已有 54 家银行失窃，但它清晰指向了一个拐点。新加坡网络安全局在 12 月 23 日致企业负责人的公开信里点明，<strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">AI 彻底改写了网络攻防的速度、规模与经济成本</span></strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">过去找一个老旧接口漏洞、写一段绕过检测的脚本，需要资深团队耗费数周；如今借助自动化工具，批量试探的边际成本趋近于零。</p>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="2160" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/plate_02_vault_door_clean.jpg?v=3" data-key="plate_02_vault_door_clean.jpg" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">传统银行金库靠厚重机械钢门守住核心，而 AI 时代的薄弱点往往藏在外部接口与自动化权限链条里。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这笔成本账，正迅速传导到华尔街和全球资本市场。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">英国《金融时报》12 月下旬报道，多家美国大银行正把原本用于业务升级的科技预算，紧急挪向网络安全防线。一旦系统被迫停摆，机构赔付的远不止账面资金，还包括合规调查、业务停顿与漫长的信誉修复。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">反过来，安全本身也长成了一门大生意。龙头 CrowdStrike 截至 2026 年 10 月底，年经常性收入已达约 <strong style="color:#1F3647;font-weight:700;">420 亿元</strong>，同比增 <strong style="color:#1F3647;font-weight:700;">27%</strong>。Gartner 更预计，2027 年全球 AI 网安支出将逼近 <strong style="color:#1F3647;font-weight:700;">5,760 亿元</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">需要保持一份商业清醒，这些收入在 12 月风波前就已形成，不能直接用来追捧某一只安全概念股。真正决定安全厂商长期价值的，是能否在攻防提速的时代交付可验证的恢复能力，而不仅仅是热搜里的情绪溢价。</p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">04</span>存款保险真能兜底吗？保护钱和保护权限是两套逻辑</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">12 月 15 日，美国参议院银行委员会听证会上，议员直接追问监管者，接连不断的网络攻击新闻下，储户的钱到底安不安全？</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">这里藏着一个几乎人人都容易搞混的常识。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">无论是美国的联邦存款保险，还是中国的存款保险条例，<strong style="color:#1F3647;font-weight:700;"><span style="border-bottom:2.5px solid #B85337;padding-bottom:1px;color:#1F3647;font-weight:700;">存款保险的基本职责，是在受保银行倒闭破产时对合格存款进行偿付</span></strong>，它并不为每一笔账户诈骗或未授权盗转直接买单。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">如果账户真的发生未经本人授权的电子划转，究竟由谁承担责任、能不能全额追回，要依据交易规则、身份核验记录、报案时效与具体过错来判定。这也是为什么新加坡马来亚银行此次主动承诺赔付，属于个案处置，不能直接推演成所有情况都会自动兜底。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">对于正在拥抱 AI 的企业，逻辑一模一样。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">让 AI 自动汇总财务报表、比对发票、标记异常流水，这是 <strong style="color:#1F3647;font-weight:700;">提效权限</strong>；允许它直接修改系统代码、绕过人工审批下发大额划款指令，这是 <strong style="color:#1F3647;font-weight:700;">资金处置权限</strong>。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">美国货币监理署 2026 年 11 月发布的银行 AI 监管指引说得很透彻，评估风险不能只看模型有多聪明，必须盯死可能后果、自主权限与人工监督三条线。</p>
-<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/diagram_03_permission_boundary_v2.png?v=3" data-key="diagram_03_permission_boundary_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:0 0 16px 0;font-size:12px;color:#6C7782;line-height:1.55;text-align:center;">低风险事务交给自动化提速，大额划转与核心权限必须守住银行侧限额与人工独立复核。留一点好奇 整理制图</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">在我看来，从十天前的聊天马赛克到今天的企业银企直联，背后的底层铁律其实没有变。<strong style="color:#1F3647;font-weight:700;">真正高级的自动化，绝不意味着把所有开关交出去无人看管；机器负责跑在效率线上，人必须死死握住最后一道不可逆的授权阀门。</strong></p>
-<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DFD9CE;font-size:17.5px;font-weight:700;line-height:1.45;color:#1F3647;"><span style="display:inline-block;background-color:#1F3647;color:#FAF8F4;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">05</span>屏幕打不开时，先守住这 3 个实在动作</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">行为经济学家卡尼曼与特沃斯基早就指出，人类面对潜在损失时，心理痛感远强于同等收益带来的愉悦。当屏幕突然报错、资金一时看不见，大脑会自动跳到最坏的结局。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">我们不必忽视 AI 带来的新风险，也绝不必被一条不完整的弹窗吓乱阵脚。如果某天真的碰到网银异常，直接照着做这 <strong style="color:#1F3647;font-weight:700;">3 个实在动作</strong> 就够了。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第一，绝不点陌生“解冻”或“协助退款”链接。</strong> 任何自称客服发来的恢复入口都直接忽略，永远自己手动打开银行官方软件，或拨打银行卡背面印着的官方电话核实。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第二，第一时间核对流水与余额。</strong> 只要发现未经本人授权的真实交易，立刻联系开户银行走官方挂失与冻结通道，留存完整截图、短信和通话记录，必要时同步报警。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;"><strong style="color:#1F3647;font-weight:700;">第三，把验证码和授权关死在自己手里。</strong> 不向任何人透露密码、动态口令或陌生设备确认请求，涉及赔付与责任只看官方书面业务规则，不轻信任何口头保证。</p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">保护金融基础设施的韧性，是银行与监管必须扛起的重责；而在 AI 把一切都越推越快的时代，<strong style="color:#1F3647;font-weight:700;">看清服务、数据、资金的边界，握紧属于自己的最后一道授权开关，才是每个储户最稳的护城河。</strong></p>
-<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1D242C;text-align:justify;">网银一时打不开，先别急着慌。把三件事分清楚，你心里自然就有底了。</p>
-<p style="margin:18px 0 12px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/bookmark_04_account_guard_v2.png?v=3" data-key="bookmark_04_account_guard_v2.png" style="width:100%;height:auto;display:block;"/></p>
-<p style="margin:10px 0 0 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/qr_05_bank_security_colophon_v2.png?v=3" data-key="qr_05_bank_security_colophon_v2.png" style="width:100%;height:auto;display:block;"/></p>
+<section data-role="outer" style="background-color:#F4F5F6;padding:18px 16px 26px 16px;color:#1E2124;font-size:15.5px;line-height:1.86;letter-spacing:0.35px;">
+<p style="margin:0 0 14px 0;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/top_rule_00_v5.png?v=4" data-key="top_rule_00_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 18px 0;padding:11px 13px;background-color:#FFFFFF;border-left:3.5px solid #2E3236;border-top:1px solid #DCDEE2;border-right:1px solid #DCDEE2;border-bottom:1px solid #DCDEE2;font-size:13.5px;line-height:1.7;color:#4B5158;"><strong style="color:#202326;font-weight:700;">周二商业深观察</strong>｜十天前那篇《马赛克》还在讨论 AI 还原聊天截图，这几天 AI 已经盯上了企业支付接口与全球多家金融机构。这篇不贩卖恐慌，用全球四份一手公告帮你分清服务停摆、信息泄露和资金盗转三件事，看懂存款保险到底保什么，文末留 3 个遇异常就能用的自查动作。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">十天前，我们刚聊完大模型九分钟还原重度聊天马赛克。当时很多人觉得，那不过是极客圈里炫技的隐私测试。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">没想到才过一周多，战火已经从聊天截图烧到了真金白银的金融接口。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">如果今天早上，你突然发现自己的网银打不开，第一反应会是什么？大多数人大概不会去想服务器维护，而是心头一紧，立刻去想账户里攒下的存款。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月下旬，新加坡一家大银行真的遇上了这一幕。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 25 日，马来亚银行在新加坡的业务突然限制了网页网银访问。不过，当时客户的手机银行、银行卡和自动柜员机依然可以正常使用。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">两天后的 12 月 27 日，银行公布最新进展，约 <strong style="color:#202326;font-weight:700;">1,160 名</strong> 客户涉及未授权活动，其中 <strong style="color:#202326;font-weight:700;">138 人</strong> 发生未授权资金转移，总额约 <strong style="color:#202326;font-weight:700;">117 万元</strong>。银行承诺赔偿相关损失，但调查仍在继续，也未确认是否有 AI 参与。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">同一家银行，同一场风波，有人只是网页一时进不去，有人账户却真的出现了异常划转。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">网页关了，账户里的钱就一定没了吗？反过来，页面一切正常，资金就绝对安全吗？</strong></p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">01</span>国内 50 多家机构遇袭，别把外围接口当成银行核心失守</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">几乎就在同一时间，国内财经媒体也爆出一则重磅消息。财新 12 月 26 日援引多位支付行业人士称，<strong style="color:#202326;font-weight:700;">50 多家</strong> 第三方支付机构的银企直联结算端口遭遇借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 28 日，多家银行发布企业账户资金安全风险提示，不少企业财务甚至连夜排查前置机和权限。一时间，很多人开始担心自己手机里的个人存款。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">在我看来，面对这类突发新闻，<strong style="color:#202326;font-weight:700;">最先要避开的误区，就是把企业办公系统接口和个人银行核心系统混为一谈</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这次国内披露的攻击路径，主要集中在企业侧的办公和财务连接端口，并不意味着几十家银行的核心账务防火墙被攻破，和每个人日常使用的个人手机银行属于完全不同的业务场景。</p>
+<p style="margin:14px 0 16px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/illus_01_vault_cable_v5.png?v=4" data-key="illus_01_vault_cable_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">要想不被碎片消息带着跑，只需把所有金融安全新闻拆成 <strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">三个彼此独立的问题</span></strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">先看服务还能不能正常使用。</strong> 2024 年，网安公司 CrowdStrike 一次软件更新缺陷导致全球约 <strong style="color:#202326;font-weight:700;">850 万台</strong> 电脑蓝屏停摆，官方明确那与恶意攻击无关。网页打不开，可能是普通故障，也可能是银行主动拉闸止损。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">再看个人信息有没有被读取或带走。</strong> 12 月新加坡一家大型医疗机构披露约 110 万人行政资料遭未授权访问，但病历和银行卡数据物理隔离、并未波及。信息被看到，不等于钱被转走。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">最后才看账户里有没有出现未经本人授权的真实划转。</strong></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">信息安全经典框架早就把保密性、完整性和可用性严格区分。这三件事可能同时发生，但任何一件都不能直接替代另外两件。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">02</span>全球四家机构对照：网银停了、钱还在，还是自有资金受损？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">把视线拉到全球，12 月短短几周内，美、法、印、新四地接连披露金融安全事件，放在一起看，反差极其耐人寻味。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月初，美国大型养老金融集团 Principal Financial 监测到异常后，主动关闭了部分线上系统。在北美投资社区里，临近退休的客户焦虑地讨论年底账户无法登录该怎么办。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">公司首席执行官 12 月 16 日接受媒体采访时坦言，有迹象显示 AI 参与了这次攻击，但强调并非最终结论。实际上，期间退休金发放和核心资产管理照常运转，随后监管披露也确认客户已恢复登录和交易。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月底，印度 Axis Bank 向交易所通报发现安全事件，初步评估其银行业务、数字服务和支付通道均未中断。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">反差更大的是法国 Crédit Mutuel Arkéa 银行。它在 12 月向投资者披露，11 月的安全事件造成的是 <strong style="color:#202326;font-weight:700;">银行自有资金</strong> 受损，具体净额仍在核算，而 <strong style="color:#202326;font-weight:700;">客户资产并未受到影响</strong>。</p>
+<section style="background-color:#2E3236;color:#FFFFFF;padding:16px 16px 14px 16px;margin:18px 0;border-bottom:3.5px solid #B53D2A;"><p style="margin:0 0 8px 0;font-size:15.5px;line-height:1.7;font-weight:700;color:#FFFFFF;">“ 看到一个打不开的网银页面，不足以证明钱的去向。把服务中断、数据泄露与资金盗转混为一谈，才是焦虑跑过事实的真正原因。</p><p style="margin:0;font-size:11.5px;color:#C8CDD2;text-align:right;letter-spacing:0.8px;">留一点好奇 · 周二商业深观察</p></section>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/chart_01_bank_risk_matrix_v5.png?v=4" data-key="chart_01_bank_risk_matrix_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">2026 年 11–12 月四家金融机构官方披露矩阵与新加坡马来亚银行三层状态边界。留一点好奇 整理制图</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">放在同一张对照表里就能看清，金融系统出状况时，服务暂停、客户资金损失和机构自有资金损失，从来是三笔必须分开算的账。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">03</span>AI 到底改变了什么？安全正在变成一门千亿成本账</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">那 AI 在这波风波里，究竟扮演了什么角色？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">德国安全咨询机构 Corporate Trust 统计显示，截至 2026 年 12 月 16 日，全球已公开披露 <strong style="color:#202326;font-weight:700;">970 起</strong> AI 参与的网络攻击，比 2025 年全年暴涨 <strong style="color:#202326;font-weight:700;">15.7 倍</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">网安研究机构 Group-IB 也在 12 月 10 日发布报告，8 月至 12 月初观测到 <strong style="color:#202326;font-weight:700;">54 家</strong> 金融机构出现 AI 自动化探测或入侵迹象，其中确认系统遭入侵的包括 6 家银行和 9 家支付公司。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">注意，这绝非说明全球已有 54 家银行失窃，但它清晰指向了一个拐点。新加坡网络安全局在 12 月 23 日致企业负责人的公开信里点明，<strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">AI 彻底改写了网络攻防的速度、规模与经济成本</span></strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">过去找一个老旧接口漏洞、写一段绕过检测的脚本，需要资深团队耗费数周；如今借助自动化工具，批量试探的边际成本趋近于零。</p>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="2160" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/plate_02_vault_door_clean_v5.jpg?v=4" data-key="plate_02_vault_door_clean_v5.jpg" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">传统银行金库靠厚重机械钢门守住核心，而 AI 时代的薄弱点往往藏在外部接口与自动化权限链条里。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这笔成本账，正迅速传导到华尔街和全球资本市场。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">英国《金融时报》12 月下旬报道，多家美国大银行正把原本用于业务升级的科技预算，紧急挪向网络安全防线。一旦系统被迫停摆，机构赔付的远不止账面资金，还包括合规调查、业务停顿与漫长的信誉修复。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">反过来，安全本身也长成了一门大生意。龙头 CrowdStrike 截至 2026 年 10 月底，年经常性收入已达约 <strong style="color:#202326;font-weight:700;">420 亿元</strong>，同比增 <strong style="color:#202326;font-weight:700;">27%</strong>。Gartner 更预计，2027 年全球 AI 网安支出将逼近 <strong style="color:#202326;font-weight:700;">5,760 亿元</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">需要保持一份商业清醒，这些收入在 12 月风波前就已形成，不能直接用来追捧某一只安全概念股。真正决定安全厂商长期价值的，是能否在攻防提速的时代交付可验证的恢复能力，而不仅仅是热搜里的情绪溢价。</p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">04</span>存款保险真能兜底吗？保护钱和保护权限是两套逻辑</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">12 月 15 日，美国参议院银行委员会听证会上，议员直接追问监管者，接连不断的网络攻击新闻下，储户的钱到底安不安全？</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">这里藏着一个几乎人人都容易搞混的常识。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">无论是美国的联邦存款保险，还是中国的存款保险条例，<strong style="color:#202326;font-weight:700;"><span style="border-bottom:2.5px solid #B53D2A;padding-bottom:1px;color:#202326;font-weight:700;">存款保险的基本职责，是在受保银行倒闭破产时对合格存款进行偿付</span></strong>，它并不为每一笔账户诈骗或未授权盗转直接买单。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">如果账户真的发生未经本人授权的电子划转，究竟由谁承担责任、能不能全额追回，要依据交易规则、身份核验记录、报案时效与具体过错来判定。这也是为什么新加坡马来亚银行此次主动承诺赔付，属于个案处置，不能直接推演成所有情况都会自动兜底。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">对于正在拥抱 AI 的企业，逻辑一模一样。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">让 AI 自动汇总财务报表、比对发票、标记异常流水，这是 <strong style="color:#202326;font-weight:700;">提效权限</strong>；允许它直接修改系统代码、绕过人工审批下发大额划款指令，这是 <strong style="color:#202326;font-weight:700;">资金处置权限</strong>。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">美国货币监理署 2026 年 11 月发布的银行 AI 监管指引说得很透彻，评估风险不能只看模型有多聪明，必须盯死可能后果、自主权限与人工监督三条线。</p>
+<p style="margin:16px 0 6px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/diagram_03_permission_boundary_v5.png?v=4" data-key="diagram_03_permission_boundary_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:0 0 16px 0;font-size:12px;color:#6D737A;line-height:1.55;text-align:center;">低风险事务交给自动化提速，大额划转与核心权限必须守住银行侧限额与人工独立复核。留一点好奇 整理制图</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">在我看来，从十天前的聊天马赛克到今天的企业银企直联，背后的底层铁律其实没有变。<strong style="color:#202326;font-weight:700;">真正高级的自动化，绝不意味着把所有开关交出去无人看管；机器负责跑在效率线上，人必须死死握住最后一道不可逆的授权阀门。</strong></p>
+<p style="margin:26px 0 14px 0;padding-top:14px;border-top:1px solid #DCDEE2;font-size:17.5px;font-weight:700;line-height:1.45;color:#202326;"><span style="display:inline-block;background-color:#2E3236;color:#F4F5F6;font-size:13px;padding:1px 7px;margin-right:8px;vertical-align:1px;">05</span>屏幕打不开时，先守住这 3 个实在动作</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">行为经济学家卡尼曼与特沃斯基早就指出，人类面对潜在损失时，心理痛感远强于同等收益带来的愉悦。当屏幕突然报错、资金一时看不见，大脑会自动跳到最坏的结局。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">我们不必忽视 AI 带来的新风险，也绝不必被一条不完整的弹窗吓乱阵脚。如果某天真的碰到网银异常，直接照着做这 <strong style="color:#202326;font-weight:700;">3 个实在动作</strong> 就够了。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第一，绝不点陌生“解冻”或“协助退款”链接。</strong> 任何自称客服发来的恢复入口都直接忽略，永远自己手动打开银行官方软件，或拨打银行卡背面印着的官方电话核实。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第二，第一时间核对流水与余额。</strong> 只要发现未经本人授权的真实交易，立刻联系开户银行走官方挂失与冻结通道，留存完整截图、短信和通话记录，必要时同步报警。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;"><strong style="color:#202326;font-weight:700;">第三，把验证码和授权关死在自己手里。</strong> 不向任何人透露密码、动态口令或陌生设备确认请求，涉及赔付与责任只看官方书面业务规则，不轻信任何口头保证。</p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">保护金融基础设施的韧性，是银行与监管必须扛起的重责；而在 AI 把一切都越推越快的时代，<strong style="color:#202326;font-weight:700;">看清服务、数据、资金的边界，握紧属于自己的最后一道授权开关，才是每个储户最稳的护城河。</strong></p>
+<p style="margin:0 0 15px 0;font-size:15.5px;line-height:1.86;color:#1E2124;text-align:justify;">网银一时打不开，先别急着慌。把三件事分清楚，你心里自然就有底了。</p>
+<p style="margin:18px 0 12px 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/bookmark_04_account_guard_v5.png?v=4" data-key="bookmark_04_account_guard_v5.png" style="width:100%;height:auto;display:block;"/></p>
+<p style="margin:10px 0 0 0;text-align:center;"><img data-w="1800" src="https://raw.githubusercontent.com/vivienchen528/liuyidianhaoqi-media/main/2026-12-29-ai-bank-security/img/qr_05_bank_security_colophon_v5.png?v=4" data-key="qr_05_bank_security_colophon_v5.png" style="width:100%;height:auto;display:block;"/></p>
 </section>
 <p style="margin:0;padding:0;line-height:0;font-size:0;">&#8203;</p></div>
 <div class="toast" id="toast">已复制</div>
